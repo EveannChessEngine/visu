@@ -956,6 +956,1778 @@
      "fuente": "https://www.inaturalist.org/observations/134657544"
     }
    ]
+  },
+  {
+   "id": "canis-lupus-signatus",
+   "comun": "Lobo ibérico",
+   "alternativos": [
+    "Lobo"
+   ],
+   "cientifico": "Canis lupus signatus",
+   "orden": "Carnivora",
+   "nombre_inat": "Canis lupus",
+   "familia": "Canidae",
+   "rasgos": [
+    "Líneas negras verticales en las patas delanteras (signatus).",
+    "Mancha oscura a lo largo de la cola y en la cruz.",
+    "Orejas rígidas, triangulares y proporcionalmente cortas.",
+    "Pelaje heterogéneo con tonos grises, ocres y negros."
+   ],
+   "imagenes": [
+    "img/canis-lupus-signatus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/canis-lupus-signatus_1.jpg",
+     "autor": "Andrew Simon",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/98095443"
+    },
+    {
+     "src": "web/canis-lupus-signatus_2.jpg",
+     "autor": "Matt Muir",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/233808797"
+    },
+    {
+     "src": "web/canis-lupus-signatus_3.jpg",
+     "autor": "Matt Muir",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/267621357"
+    },
+    {
+     "src": "web/canis-lupus-signatus_4.jpg",
+     "autor": "James Telford",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/168328453"
+    },
+    {
+     "src": "web/canis-lupus-signatus_5.jpg",
+     "autor": "gerardbertrand",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/260696914"
+    },
+    {
+     "src": "web/canis-lupus-signatus_6.jpg",
+     "autor": "Isaac Krone",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/89398521"
+    },
+    {
+     "src": "web/canis-lupus-signatus_7.jpg",
+     "autor": "Kim Selbee",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/89575669"
+    },
+    {
+     "src": "web/canis-lupus-signatus_8.jpg",
+     "autor": "Rob Foster",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/79770024"
+    }
+   ]
+  },
+  {
+   "id": "vulpes-vulpes",
+   "comun": "Zorro común",
+   "alternativos": [
+    "Zorro"
+   ],
+   "cientifico": "Vulpes vulpes",
+   "orden": "Carnivora",
+   "familia": "Canidae",
+   "rasgos": [
+    "Hocico muy alargado y orejas grandes oscuras por detrás.",
+    "Cola larga y tupida, frecuentemente con la punta blanca.",
+    "Pelaje rojizo o pardo-anaranjado.",
+    "Carnívoro generalista de gran inteligencia adaptativa."
+   ],
+   "imagenes": [
+    "img/vulpes-vulpes_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/vulpes-vulpes_1.jpg",
+     "autor": "David Willingham",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/166915295"
+    },
+    {
+     "src": "web/vulpes-vulpes_2.jpg",
+     "autor": "Morten Ross",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/73963295"
+    },
+    {
+     "src": "web/vulpes-vulpes_3.jpg",
+     "autor": "Алина Урусова",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/36315268"
+    },
+    {
+     "src": "web/vulpes-vulpes_4.jpg",
+     "autor": "Zac Peterson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/193343054"
+    },
+    {
+     "src": "web/vulpes-vulpes_5.jpg",
+     "autor": "Thibaud Aronson",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/71944440"
+    },
+    {
+     "src": "web/vulpes-vulpes_6.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/39644107"
+    },
+    {
+     "src": "web/vulpes-vulpes_7.jpg",
+     "autor": "Mark Apgar",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/259712190"
+    },
+    {
+     "src": "web/vulpes-vulpes_8.jpg",
+     "autor": "Kristof Zyskowski",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/337713510"
+    }
+   ]
+  },
+  {
+   "id": "lynx-pardinus",
+   "comun": "Lince ibérico",
+   "alternativos": [
+    "Lince"
+   ],
+   "cientifico": "Lynx pardinus",
+   "orden": "Carnivora",
+   "familia": "Felidae",
+   "rasgos": [
+    "Pinceles de pelo negro en la punta de las orejas.",
+    "Patillas largas a ambos lados de la cara.",
+    "Cola muy corta con el extremo completamente negro.",
+    "Pelaje moteado con manchas negras sobre fondo ocre."
+   ],
+   "imagenes": [
+    "img/lynx-pardinus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/lynx-pardinus_1.jpg",
+     "autor": "Nils",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/111290125"
+    },
+    {
+     "src": "web/lynx-pardinus_2.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/252962709"
+    },
+    {
+     "src": "web/lynx-pardinus_3.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/358364995"
+    },
+    {
+     "src": "web/lynx-pardinus_4.jpg",
+     "autor": "Barry Stewart",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/399109711"
+    },
+    {
+     "src": "web/lynx-pardinus_5.jpg",
+     "autor": "Pablo Galván Mateos",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/197154550"
+    },
+    {
+     "src": "web/lynx-pardinus_6.jpg",
+     "autor": "Christoph Moning",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/268341652"
+    },
+    {
+     "src": "web/lynx-pardinus_7.jpg",
+     "autor": "Barry Stewart",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/399523942"
+    },
+    {
+     "src": "web/lynx-pardinus_8.jpg",
+     "autor": "Barry Stewart",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/399523943"
+    }
+   ]
+  },
+  {
+   "id": "herpestes-ichneumon",
+   "comun": "Meloncillo",
+   "alternativos": [],
+   "cientifico": "Herpestes ichneumon",
+   "orden": "Carnivora",
+   "familia": "Herpestidae",
+   "rasgos": [
+    "Única mangosta europea; silueta alargada y baja.",
+    "Pelaje grisáceo uniforme con aspecto de \"pelo de alambre\".",
+    "Cola larga que termina en un mechón de pelos negros densos.",
+    "Ojos pequeños de pupila horizontal; patas muy cortas."
+   ],
+   "imagenes": [
+    "img/herpestes-ichneumon_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/herpestes-ichneumon_1.jpg",
+     "autor": "Jose Castro",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/308855152"
+    },
+    {
+     "src": "web/herpestes-ichneumon_2.jpg",
+     "autor": "Karen Eichholz",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/34535566"
+    },
+    {
+     "src": "web/herpestes-ichneumon_3.jpg",
+     "autor": "Paulo Martins",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/194440770"
+    },
+    {
+     "src": "web/herpestes-ichneumon_4.jpg",
+     "autor": "yelena_antipova",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/147966793"
+    },
+    {
+     "src": "web/herpestes-ichneumon_5.jpg",
+     "autor": "Christiaan Viljoen",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/91505597"
+    },
+    {
+     "src": "web/herpestes-ichneumon_6.jpg",
+     "autor": "Duarte Frade",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/60340469"
+    },
+    {
+     "src": "web/herpestes-ichneumon_7.jpg",
+     "autor": "Javier Sánchez Álvarez",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/312294719"
+    },
+    {
+     "src": "web/herpestes-ichneumon_8.jpg",
+     "autor": "Eugene Hahndiek",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/247438122"
+    }
+   ]
+  },
+  {
+   "id": "mustela-nivalis",
+   "comun": "Comadreja",
+   "alternativos": [],
+   "cientifico": "Mustela nivalis",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "El carnívoro más pequeño de Europa; cuerpo extremadamente flexible.",
+    "Línea divisoria nítida entre el dorso pardo y el vientre blanco.",
+    "Cola corta, del mismo color que el dorso, sin punta negra.",
+    "Gran agilidad para penetrar en galerías de roedores."
+   ],
+   "imagenes": [
+    "img/mustela-nivalis_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/mustela-nivalis_1.jpg",
+     "autor": "Patrascu Lucian-Marius",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/104638677"
+    },
+    {
+     "src": "web/mustela-nivalis_2.jpg",
+     "autor": "Emad Tahaei",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/149710566"
+    },
+    {
+     "src": "web/mustela-nivalis_3.jpg",
+     "autor": "Leonardo Ancillotto",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/2622022"
+    },
+    {
+     "src": "web/mustela-nivalis_4.jpg",
+     "autor": "uusijani",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/179528448"
+    },
+    {
+     "src": "web/mustela-nivalis_5.jpg",
+     "autor": "Ged Tranter",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/190564177"
+    },
+    {
+     "src": "web/mustela-nivalis_6.jpg",
+     "autor": "Emily Roberts",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/29226351"
+    },
+    {
+     "src": "web/mustela-nivalis_7.jpg",
+     "autor": "Полина Полежанкина",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/197613158"
+    },
+    {
+     "src": "web/mustela-nivalis_8.jpg",
+     "autor": "Вячеслав Юсупов",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/194669067"
+    }
+   ]
+  },
+  {
+   "id": "martes-foina",
+   "comun": "Garduña",
+   "alternativos": [],
+   "cientifico": "Martes foina",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Babero de color blanco puro que se bifurca hacia las patas.",
+    "Trufa (nariz) de color carne o rosado.",
+    "Orejas más cortas y separadas que en la marta.",
+    "Almohadillas de los pies visibles y desprovistas de pelo."
+   ],
+   "imagenes": [
+    "img/martes-foina_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/martes-foina_1.jpg",
+     "autor": "Лариса Артемьева",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/224829306"
+    },
+    {
+     "src": "web/martes-foina_2.jpg",
+     "autor": "Juan Rodríguez",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/190994457"
+    },
+    {
+     "src": "web/martes-foina_3.jpg",
+     "autor": "Sylvain Montagner",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/369073004"
+    },
+    {
+     "src": "web/martes-foina_4.jpg",
+     "autor": "Morten Rosenvold Villadsen",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/255703106"
+    },
+    {
+     "src": "web/martes-foina_5.jpg",
+     "autor": "Johannes Schuster",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/111788131"
+    },
+    {
+     "src": "web/martes-foina_6.jpg",
+     "autor": "yelena_antipova",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/305780552"
+    },
+    {
+     "src": "web/martes-foina_7.jpg",
+     "autor": "Emad Tahaei",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/116952028"
+    },
+    {
+     "src": "web/martes-foina_8.jpg",
+     "autor": "2018-2026 SgobboVista. Inh.: Larissa und Sonja Sgobbo",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/312876413"
+    }
+   ]
+  },
+  {
+   "id": "felis-silvestris",
+   "comun": "Gato montés",
+   "alternativos": [],
+   "cientifico": "Felis silvestris",
+   "orden": "Carnivora",
+   "familia": "Felidae",
+   "rasgos": [
+    "Cola ancha, cilíndrica, con anillos negros y punta negra roma.",
+    "Línea dorsal negra que termina antes de la base de la cola.",
+    "Aspecto robusto y cabeza masiva comparado con gatos domésticos.",
+    "Cuatro franjas negras longitudinales en la nuca."
+   ],
+   "imagenes": [
+    "img/felis-silvestris_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/felis-silvestris_1.jpg",
+     "autor": "Илья Руденко",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/126942494"
+    },
+    {
+     "src": "web/felis-silvestris_2.jpg",
+     "autor": "Antoine Thivolle",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/334390691"
+    },
+    {
+     "src": "web/felis-silvestris_3.jpg",
+     "autor": "Žan Babič",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/285407232"
+    },
+    {
+     "src": "web/felis-silvestris_4.jpg",
+     "autor": "Дауд Арсанукаев",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/78139310"
+    },
+    {
+     "src": "web/felis-silvestris_5.jpg",
+     "autor": "Nils",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/142455347"
+    },
+    {
+     "src": "web/felis-silvestris_6.jpg",
+     "autor": "Василина Струс",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/260786024"
+    },
+    {
+     "src": "web/felis-silvestris_7.jpg",
+     "autor": "Dan",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/381121466"
+    },
+    {
+     "src": "web/felis-silvestris_8.jpg",
+     "autor": "Karsten Ste",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/340950893"
+    }
+   ]
+  },
+  {
+   "id": "martes-martes",
+   "comun": "Marta",
+   "alternativos": [],
+   "cientifico": "Martes martes",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Babero de color amarillento, crema o naranja, no bifurcado.",
+    "Trufa (nariz) completamente negra o muy oscura.",
+    "Plantas de los pies cubiertas de pelo denso.",
+    "Orejas proporcionalmente más grandes y juntas que la garduña."
+   ],
+   "imagenes": [
+    "img/martes-martes_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/martes-martes_1.jpg",
+     "autor": "Bartosz Sarnowski",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/357943758"
+    },
+    {
+     "src": "web/martes-martes_2.jpg",
+     "autor": "Christoph Moning",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/37840983"
+    },
+    {
+     "src": "web/martes-martes_3.jpg",
+     "autor": "nevwright",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/27774693"
+    },
+    {
+     "src": "web/martes-martes_4.jpg",
+     "autor": "Oleg Kosterin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/73201298"
+    },
+    {
+     "src": "web/martes-martes_5.jpg",
+     "autor": "Vova Jd",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/242180210"
+    },
+    {
+     "src": "web/martes-martes_6.jpg",
+     "autor": "Vsevolod Rudyi",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/47602348"
+    },
+    {
+     "src": "web/martes-martes_7.jpg",
+     "autor": "Александр Богачёв",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/278367289"
+    },
+    {
+     "src": "web/martes-martes_8.jpg",
+     "autor": "Павел Кунгуров",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/267494663"
+    }
+   ]
+  },
+  {
+   "id": "meles-meles",
+   "comun": "Tejón común",
+   "alternativos": [
+    "Tejón"
+   ],
+   "cientifico": "Meles meles",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Cabeza blanca con dos franjas negras que cubren los ojos.",
+    "Cuerpo robusto, rechoncho y patas cortas con garras excavadoras.",
+    "Pelaje dorsal grisáceo y vientre negro.",
+    "Hábitos nocturnos y alimentación omnívora."
+   ],
+   "imagenes": [
+    "img/meles-meles_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/meles-meles_1.jpg",
+     "autor": "Mark Wilkinson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/5723"
+    },
+    {
+     "src": "web/meles-meles_2.jpg",
+     "autor": "SteveM4560",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/200173579"
+    },
+    {
+     "src": "web/meles-meles_3.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/311991839"
+    },
+    {
+     "src": "web/meles-meles_4.jpg",
+     "autor": "Ewan Shilland",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/354853298"
+    },
+    {
+     "src": "web/meles-meles_5.jpg",
+     "autor": "Duncan Brooks",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/122934859"
+    },
+    {
+     "src": "web/meles-meles_6.jpg",
+     "autor": "Pierre Chevillard",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/343475780"
+    },
+    {
+     "src": "web/meles-meles_7.jpg",
+     "autor": "Mark Wilkinson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/39879544"
+    },
+    {
+     "src": "web/meles-meles_8.jpg",
+     "autor": "Ewan Shilland",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/266809807"
+    }
+   ]
+  },
+  {
+   "id": "mustela-putorius",
+   "comun": "Turón",
+   "alternativos": [],
+   "cientifico": "Mustela putorius",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Diseño facial blanquecino en forma de antifaz.",
+    "Pelaje oscuro con el subpelo amarillento visible al moverse.",
+    "Orejas oscuras bordeadas por un reborde blanco.",
+    "Ancestro salvaje del hurón doméstico."
+   ],
+   "imagenes": [
+    "img/mustela-putorius_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/mustela-putorius_1.jpg",
+     "autor": "Ralf",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/109669207"
+    },
+    {
+     "src": "web/mustela-putorius_2.jpg",
+     "autor": "Manuel Schwarz",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/54911011"
+    },
+    {
+     "src": "web/mustela-putorius_3.jpg",
+     "autor": "olrett",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/163304492"
+    },
+    {
+     "src": "web/mustela-putorius_4.jpg",
+     "autor": "David Boso",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/362138668"
+    },
+    {
+     "src": "web/mustela-putorius_5.jpg",
+     "autor": "olrett",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/415064169"
+    },
+    {
+     "src": "web/mustela-putorius_6.jpg",
+     "autor": "Sara Navarro",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/338565079"
+    },
+    {
+     "src": "web/mustela-putorius_7.jpg",
+     "autor": "Martin M",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/312141235"
+    },
+    {
+     "src": "web/mustela-putorius_8.jpg",
+     "autor": "Viktor Strenada",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/279667555"
+    }
+   ]
+  },
+  {
+   "id": "mustela-putorius-furo",
+   "comun": "Hurón",
+   "alternativos": [],
+   "cientifico": "Mustela putorius furo",
+   "orden": "Carnivora",
+   "nombre_inat": "Mustela furo",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Forma doméstica del turón silvestre.",
+    "Cuerpo extremadamente alargado y serpentiforme.",
+    "Frecuente albinismo o coloración \"sable\" con antifaz difuso.",
+    "Hocico más chato y cráneo menor que la forma salvaje.",
+    "Nota: se diferencia del turón en que el hurón no tiene las orejas blancas."
+   ],
+   "imagenes": [
+    "img/mustela-putorius-furo_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/mustela-putorius-furo_1.jpg",
+     "autor": "strewick",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/110464212"
+    },
+    {
+     "src": "web/mustela-putorius-furo_2.jpg",
+     "autor": "Rebecca Gimenez Husted",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/127584236"
+    },
+    {
+     "src": "web/mustela-putorius-furo_3.jpg",
+     "autor": "Vítor Jorge",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/124763220"
+    },
+    {
+     "src": "web/mustela-putorius-furo_4.jpg",
+     "autor": "Paul Dufour",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/409221062"
+    },
+    {
+     "src": "web/mustela-putorius-furo_5.jpg",
+     "autor": "Tim Park",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/85596078"
+    },
+    {
+     "src": "web/mustela-putorius-furo_6.jpg",
+     "autor": "Colin Meurk",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/344321752"
+    },
+    {
+     "src": "web/mustela-putorius-furo_7.jpg",
+     "autor": "Colin Meurk",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/960964"
+    },
+    {
+     "src": "web/mustela-putorius-furo_8.jpg",
+     "autor": "danrob",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/336671763"
+    }
+   ]
+  },
+  {
+   "id": "mustela-lutreola",
+   "comun": "Visón europeo",
+   "alternativos": [],
+   "cientifico": "Mustela lutreola",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Mancha blanca en el labio superior y en el inferior.",
+    "Pelaje de color marrón chocolate oscuro uniforme.",
+    "Especie en peligro crítico ligada a ecosistemas acuáticos.",
+    "Más pequeño que el visón americano invasor."
+   ],
+   "imagenes": [
+    "img/mustela-lutreola_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/mustela-lutreola_1.jpg",
+     "autor": "Алина Урусова",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/38505995"
+    },
+    {
+     "src": "web/mustela-lutreola_2.jpg",
+     "autor": "Алина Урусова",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/37094309"
+    },
+    {
+     "src": "web/mustela-lutreola_3.jpg",
+     "autor": "José Antonio León Mangado",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/289781561"
+    }
+   ]
+  },
+  {
+   "id": "lutra-lutra",
+   "comun": "Nutria europea",
+   "alternativos": [
+    "Nutria"
+   ],
+   "cientifico": "Lutra lutra",
+   "orden": "Carnivora",
+   "familia": "Mustelidae",
+   "rasgos": [
+    "Cuerpo cilíndrico hidrodinámico adaptado a la natación.",
+    "Cabeza deprimida con vibrisas abundantes y ojos pequeños.",
+    "Cola ancha y musculosa en la base, afinándose hacia la punta.",
+    "Pelaje pardo denso e impermeable; garganta blanquecina."
+   ],
+   "imagenes": [
+    "img/lutra-lutra_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/lutra-lutra_1.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/226887382"
+    },
+    {
+     "src": "web/lutra-lutra_2.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/333843911"
+    },
+    {
+     "src": "web/lutra-lutra_3.jpg",
+     "autor": "Philipp Hoenle",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/209628180"
+    },
+    {
+     "src": "web/lutra-lutra_4.jpg",
+     "autor": "Julia Moning",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/146606327"
+    },
+    {
+     "src": "web/lutra-lutra_5.jpg",
+     "autor": "Ömer Selim Kaya",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/357107838"
+    },
+    {
+     "src": "web/lutra-lutra_6.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/335924686"
+    },
+    {
+     "src": "web/lutra-lutra_7.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/252966260"
+    },
+    {
+     "src": "web/lutra-lutra_8.jpg",
+     "autor": "Mikael Nyman",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/65078006"
+    }
+   ]
+  },
+  {
+   "id": "phoca-vitulina",
+   "comun": "Foca común",
+   "alternativos": [],
+   "cientifico": "Phoca vitulina",
+   "orden": "Carnivora",
+   "familia": "Phocidae",
+   "rasgos": [
+    "Perfil cefálico cóncavo (de \"perro\") con stop frontal.",
+    "Fosas nasales que confluyen formando una nítida letra \"V\".",
+    "Pelaje con moteado fino y manchas irregulares abundantes.",
+    "Divagante invernal en las costas atlánticas y cantábricas.",
+    "Nota: hocico de perro; manchas pequeñas."
+   ],
+   "imagenes": [
+    "img/phoca-vitulina_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/phoca-vitulina_1.jpg",
+     "autor": "David Badke",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/6009752"
+    },
+    {
+     "src": "web/phoca-vitulina_2.jpg",
+     "autor": "coasterbloom",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/232057932"
+    },
+    {
+     "src": "web/phoca-vitulina_3.jpg",
+     "autor": "nbasargin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/189347405"
+    },
+    {
+     "src": "web/phoca-vitulina_4.jpg",
+     "autor": "Chris Spain",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/232570682"
+    },
+    {
+     "src": "web/phoca-vitulina_5.jpg",
+     "autor": "Cricket Raspet",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/159104561"
+    },
+    {
+     "src": "web/phoca-vitulina_6.jpg",
+     "autor": "Elizabeth Axley",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/103911572"
+    },
+    {
+     "src": "web/phoca-vitulina_7.jpg",
+     "autor": "Marcel_Pepin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/344894030"
+    },
+    {
+     "src": "web/phoca-vitulina_8.jpg",
+     "autor": "Ben",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/391867590"
+    }
+   ]
+  },
+  {
+   "id": "monachus-monachus",
+   "comun": "Foca monje",
+   "alternativos": [],
+   "cientifico": "Monachus monachus",
+   "orden": "Carnivora",
+   "familia": "Phocidae",
+   "rasgos": [
+    "Cabeza redonda con ojos muy separados y vibrisas lisas.",
+    "Pelaje marrón oscuro con gran mancha blanca ventral.",
+    "Aletas anteriores cortas provistas de uñas robustas.",
+    "Casi extinta del litoral ibérico; estatus crítico.",
+    "Nota: no tiene manchas."
+   ],
+   "imagenes": [
+    "img/monachus-monachus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/monachus-monachus_1.jpg",
+     "autor": "Nils",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/6282912"
+    },
+    {
+     "src": "web/monachus-monachus_2.jpg",
+     "autor": "Fábio Olmos",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/56678937"
+    },
+    {
+     "src": "web/monachus-monachus_3.jpg",
+     "autor": "James Eaton",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/221766250"
+    },
+    {
+     "src": "web/monachus-monachus_4.jpg",
+     "autor": "Chris Taklis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/61790186"
+    },
+    {
+     "src": "web/monachus-monachus_5.jpg",
+     "autor": "biodiversitygr",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/36183912"
+    },
+    {
+     "src": "web/monachus-monachus_6.jpg",
+     "autor": "Chris Taklis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/14742333"
+    },
+    {
+     "src": "web/monachus-monachus_7.jpg",
+     "autor": "Chris Taklis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/70041731"
+    },
+    {
+     "src": "web/monachus-monachus_8.jpg",
+     "autor": "Chris Taklis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/61790086"
+    }
+   ]
+  },
+  {
+   "id": "halichoerus-grypus",
+   "comun": "Foca gris",
+   "alternativos": [],
+   "cientifico": "Halichoerus grypus",
+   "orden": "Carnivora",
+   "familia": "Phocidae",
+   "rasgos": [
+    "Perfil nasal recto y alargado (hocico de \"caballo\").",
+    "Fosas nasales paralelas entre sí, no formando una V.",
+    "Gran tamaño; machos notablemente mayores que hembras.",
+    "Alcanza las costas del norte peninsular desde el Atlántico.",
+    "Nota: manchas más grandes que la foca común; hocico de caballo, más rectilíneo."
+   ],
+   "imagenes": [
+    "img/halichoerus-grypus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/halichoerus-grypus_1.jpg",
+     "autor": "Dean Hester",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/17811121"
+    },
+    {
+     "src": "web/halichoerus-grypus_2.jpg",
+     "autor": "Kevin Lynch",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/52313525"
+    },
+    {
+     "src": "web/halichoerus-grypus_3.jpg",
+     "autor": "Kieran Roy Powell",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/239598378"
+    },
+    {
+     "src": "web/halichoerus-grypus_4.jpg",
+     "autor": "Katie Gipson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/118302999"
+    },
+    {
+     "src": "web/halichoerus-grypus_5.jpg",
+     "autor": "Lars Willighagen",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/197059071"
+    },
+    {
+     "src": "web/halichoerus-grypus_6.jpg",
+     "autor": "David Slawson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/222806396"
+    },
+    {
+     "src": "web/halichoerus-grypus_7.jpg",
+     "autor": "Joshua Liverman",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/21147965"
+    },
+    {
+     "src": "web/halichoerus-grypus_8.jpg",
+     "autor": "Nick Lavoie",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/341613146"
+    }
+   ]
+  },
+  {
+   "id": "ursus-arctos",
+   "comun": "Oso pardo",
+   "alternativos": [],
+   "cientifico": "Ursus arctos",
+   "orden": "Carnivora",
+   "familia": "Ursidae",
+   "rasgos": [
+    "Gran tamaño y corpulencia masiva.",
+    "Prominencia muscular característica en los hombros.",
+    "Perfil de la cabeza cóncavo con orejas redondeadas.",
+    "Pelaje pardo variable (amarillento a casi negro)."
+   ],
+   "imagenes": [
+    "img/ursus-arctos_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/ursus-arctos_1.jpg",
+     "autor": "Annika Lindqvist",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/7383584"
+    },
+    {
+     "src": "web/ursus-arctos_2.jpg",
+     "autor": "Nathan Ruser",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/190661236"
+    },
+    {
+     "src": "web/ursus-arctos_3.jpg",
+     "autor": "Antoine MARNAT",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/193504973"
+    },
+    {
+     "src": "web/ursus-arctos_4.jpg",
+     "autor": "Валерия Ковалева",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/233025196"
+    },
+    {
+     "src": "web/ursus-arctos_5.jpg",
+     "autor": "Cody Stricker",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/60391797"
+    },
+    {
+     "src": "web/ursus-arctos_6.jpg",
+     "autor": "chornobyl_research_initiative",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/326188340"
+    },
+    {
+     "src": "web/ursus-arctos_7.jpg",
+     "autor": "Валерия Ковалева",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/223421173"
+    },
+    {
+     "src": "web/ursus-arctos_8.jpg",
+     "autor": "Fábio Olmos",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/75887472"
+    }
+   ]
+  },
+  {
+   "id": "genetta-genetta",
+   "comun": "Gineta",
+   "alternativos": [],
+   "cientifico": "Genetta genetta",
+   "orden": "Carnivora",
+   "familia": "Viverridae",
+   "rasgos": [
+    "Cuerpo esbelto cubierto de manchas negras alineadas.",
+    "Cola muy larga, gruesa y anillada en blanco y negro.",
+    "Hocico afilado con mancha blanca característica bajo el ojo.",
+    "Pupila vertical y grandes orejas orientables."
+   ],
+   "imagenes": [
+    "img/genetta-genetta_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/genetta-genetta_1.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/300896172"
+    },
+    {
+     "src": "web/genetta-genetta_2.jpg",
+     "autor": "Pedro Eça",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/134501780"
+    },
+    {
+     "src": "web/genetta-genetta_3.jpg",
+     "autor": "Ashwin Viswanathan",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/190233030"
+    },
+    {
+     "src": "web/genetta-genetta_4.jpg",
+     "autor": "Lucy Keith-Diagne",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/65986931"
+    },
+    {
+     "src": "web/genetta-genetta_5.jpg",
+     "autor": "Julien Renoult",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/348381225"
+    },
+    {
+     "src": "web/genetta-genetta_6.jpg",
+     "autor": "Jan Ebr &amp; Ivana Ebrová",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/319517051"
+    },
+    {
+     "src": "web/genetta-genetta_7.jpg",
+     "autor": "Simon Tonge",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/100312859"
+    },
+    {
+     "src": "web/genetta-genetta_8.jpg",
+     "autor": "Demian Hiß",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/303427925"
+    }
+   ]
+  },
+  {
+   "id": "rhinolophus-ferrumequinum",
+   "comun": "Murciélago grande de herradura",
+   "alternativos": [
+    "M. grande de herradura",
+    "Murciélago de herradura"
+   ],
+   "cientifico": "Rhinolophus ferrumequinum",
+   "orden": "Chiroptera",
+   "familia": "Rhinolophidae",
+   "rasgos": [
+    "Excrecencia nasal membranosa compleja en forma de herradura (al revés).",
+    "El rinolófido de mayor tamaño en la península.",
+    "Carece de trago en las orejas; se envuelve en sus alas al colgar.",
+    "Vuelo bajo y pausado cerca de la vegetación.",
+    "Nota: ferrumequinum = nariz de hierro."
+   ],
+   "imagenes": [
+    "img/rhinolophus-ferrumequinum_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/rhinolophus-ferrumequinum_1.jpg",
+     "autor": "Raffaele Maiorano",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/68223826"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_2.jpg",
+     "autor": "Patrick Le Mao",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/153825146"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_3.jpg",
+     "autor": "Yves Bas",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/67037203"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_4.jpg",
+     "autor": "Kudaibergen Amirekul",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/128261202"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_5.jpg",
+     "autor": "Justin Philbois",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/164313722"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_6.jpg",
+     "autor": "Christian Oudot",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/116043988"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_7.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/248821440"
+    },
+    {
+     "src": "web/rhinolophus-ferrumequinum_8.jpg",
+     "autor": "Zac Peterson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/69466118"
+    }
+   ]
+  },
+  {
+   "id": "pipistrellus-pipistrellus",
+   "comun": "Murciélago común",
+   "alternativos": [],
+   "cientifico": "Pipistrellus pipistrellus",
+   "orden": "Chiroptera",
+   "familia": "Vespertilionidae",
+   "rasgos": [
+    "Tamaño diminuto; el murciélago más común en núcleos urbanos.",
+    "Trago de la oreja corto con el extremo redondeado.",
+    "Hocico y membranas alares de color marrón oscuro uniforme.",
+    "Nidifica frecuentemente en grietas de edificios.",
+    "Nota: se reconoce por descarte del resto."
+   ],
+   "imagenes": [
+    "img/pipistrellus-pipistrellus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/pipistrellus-pipistrellus_1.jpg",
+     "autor": "Анатолий Озерной /Anatoly Ozernoy",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/34402140"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_2.jpg",
+     "autor": "Rebecca Carter-Whitehead",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/309674087"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_3.jpg",
+     "autor": "Thierry Arbault",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/190686855"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_4.jpg",
+     "autor": "Jono",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/377266670"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_5.jpg",
+     "autor": "Matthew Morgan",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/159703734"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_6.jpg",
+     "autor": "Tom August",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/240415692"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_7.jpg",
+     "autor": "Tom August",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/127750205"
+    },
+    {
+     "src": "web/pipistrellus-pipistrellus_8.jpg",
+     "autor": "Rebecca Carter-Whitehead",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/309468456"
+    }
+   ]
+  },
+  {
+   "id": "miniopterus-schreibersii",
+   "comun": "Murciélago de cueva",
+   "alternativos": [],
+   "cientifico": "Miniopterus schreibersii",
+   "orden": "Chiroptera",
+   "familia": "Miniopteridae",
+   "rasgos": [
+    "Frente del cráneo notablemente alta y abombada.",
+    "Orejas muy cortas y triangulares, casi ocultas en el pelaje.",
+    "Alas largas y estrechas adaptadas a vuelos rápidos y directos.",
+    "Altamente gregario, forma grandes colonias en cavidades."
+   ],
+   "imagenes": [
+    "img/miniopterus-schreibersii_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/miniopterus-schreibersii_1.jpg",
+     "autor": "Yves Bas",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/102107296"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_2.jpg",
+     "autor": "Daria",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/81457060"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_3.jpg",
+     "autor": "Yves Bas",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/69863357"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_4.jpg",
+     "autor": "Diego González Dopico",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/317526040"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_5.jpg",
+     "autor": "Valentin Moser",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/10409184"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_6.jpg",
+     "autor": "Dmitry Ivanov",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/196264718"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_7.jpg",
+     "autor": "Julien Renoult",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/10623018"
+    },
+    {
+     "src": "web/miniopterus-schreibersii_8.jpg",
+     "autor": "Demian Hiß",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/186319969"
+    }
+   ]
+  },
+  {
+   "id": "tadarida-teniotis",
+   "comun": "Murciélago rabudo",
+   "alternativos": [],
+   "cientifico": "Tadarida teniotis",
+   "orden": "Chiroptera",
+   "familia": "Molossidae",
+   "rasgos": [
+    "Cola libre y larga.",
+    "Orejas muy grandes proyectadas hacia delante.",
+    "Rostro arrugado con aspecto similar a un bulldog.",
+    "Emite chillidos audibles para el oído humano durante el vuelo."
+   ],
+   "imagenes": [
+    "img/tadarida-teniotis_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/tadarida-teniotis_1.jpg",
+     "autor": "zebedeugalinha",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/255358429"
+    },
+    {
+     "src": "web/tadarida-teniotis_2.jpg",
+     "autor": "zebedeugalinha",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/255359196"
+    },
+    {
+     "src": "web/tadarida-teniotis_3.jpg",
+     "autor": "Leonardo Ancillotto",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/50759841"
+    },
+    {
+     "src": "web/tadarida-teniotis_4.jpg",
+     "autor": "Leonardo Ancillotto",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/7901252"
+    },
+    {
+     "src": "web/tadarida-teniotis_5.jpg",
+     "autor": "eloise kerroux",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/321121441"
+    },
+    {
+     "src": "web/tadarida-teniotis_6.jpg",
+     "autor": "Benoit NABHOLZ",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/397789336"
+    },
+    {
+     "src": "web/tadarida-teniotis_7.jpg",
+     "autor": "Riccardo Rocca",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/148531300"
+    },
+    {
+     "src": "web/tadarida-teniotis_8.jpg",
+     "autor": "Tommy Andriollo",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/129528968"
+    }
+   ]
+  },
+  {
+   "id": "erinaceus-europaeus",
+   "comun": "Erizo común",
+   "alternativos": [
+    "Erizo europeo"
+   ],
+   "cientifico": "Erinaceus europaeus",
+   "orden": "Eulipotyphla",
+   "familia": "Erinaceidae",
+   "rasgos": [
+    "Dorso cubierto de púas pardas con puntas claras.",
+    "Orejas cortas que apenas sobresalen de las púas faciales.",
+    "Capacidad de enrollarse en una bola compacta defensiva.",
+    "Antifaz oscuro poco definido en el rostro.",
+    "Nota: más oscuro; mancha del hocico al ojo."
+   ],
+   "imagenes": [
+    "img/erinaceus-europaeus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/erinaceus-europaeus_1.jpg",
+     "autor": "Stephan Mende",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/206025859"
+    },
+    {
+     "src": "web/erinaceus-europaeus_2.jpg",
+     "autor": "Frank Sengpiel",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/8884860"
+    },
+    {
+     "src": "web/erinaceus-europaeus_3.jpg",
+     "autor": "Esteban Stefano Pavan",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/50172897"
+    },
+    {
+     "src": "web/erinaceus-europaeus_4.jpg",
+     "autor": "Nils",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/2598703"
+    },
+    {
+     "src": "web/erinaceus-europaeus_5.jpg",
+     "autor": "Justin Cormack",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/121297251"
+    },
+    {
+     "src": "web/erinaceus-europaeus_6.jpg",
+     "autor": "R Avery",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/309791993"
+    },
+    {
+     "src": "web/erinaceus-europaeus_7.jpg",
+     "autor": "Sascha Nunheim",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/115409032"
+    },
+    {
+     "src": "web/erinaceus-europaeus_8.jpg",
+     "autor": "sarahdobson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/113706562"
+    }
+   ]
+  },
+  {
+   "id": "atelerix-algirus",
+   "comun": "Erizo moruno",
+   "alternativos": [],
+   "cientifico": "Atelerix algirus",
+   "orden": "Eulipotyphla",
+   "familia": "Erinaceidae",
+   "rasgos": [
+    "Coloración general de las púas notablemente más clara.",
+    "Banda de piel sin púas en la frente (\"raya del pelo\").",
+    "Orejas proporcionalmente más grandes y visibles.",
+    "Cara blanca y vientre claro.",
+    "Nota: más claro en general."
+   ],
+   "imagenes": [
+    "img/atelerix-algirus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/atelerix-algirus_1.jpg",
+     "autor": "Mirela",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/108424658"
+    },
+    {
+     "src": "web/atelerix-algirus_2.jpg",
+     "autor": "Karim Haddad",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/42018920"
+    },
+    {
+     "src": "web/atelerix-algirus_3.jpg",
+     "autor": "Martiño Cabana Otero",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/368290002"
+    },
+    {
+     "src": "web/atelerix-algirus_4.jpg",
+     "autor": "Lennart Hudel",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/408919293"
+    },
+    {
+     "src": "web/atelerix-algirus_5.jpg",
+     "autor": "Sofyane Zaroual",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/73676320"
+    },
+    {
+     "src": "web/atelerix-algirus_6.jpg",
+     "autor": "SkippingShoe",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/118340958"
+    },
+    {
+     "src": "web/atelerix-algirus_7.jpg",
+     "autor": "Mirela",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/104824368"
+    },
+    {
+     "src": "web/atelerix-algirus_8.jpg",
+     "autor": "Daniel Heras González",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/382532938"
+    }
+   ]
+  },
+  {
+   "id": "crocidura-russula",
+   "comun": "Musaraña gris",
+   "alternativos": [],
+   "cientifico": "Crocidura russula",
+   "orden": "Eulipotyphla",
+   "familia": "Soricidae",
+   "rasgos": [
+    "Dientes totalmente blancos (sin puntas rojizas).",
+    "Orejas grandes y pabellones auditivos muy visibles.",
+    "Cola con pelos largos y finos que destacan de forma dispersa.",
+    "Hocico puntiagudo con largas vibrisas táctiles.",
+    "Nota: como un ratón \"trompudo\"."
+   ],
+   "imagenes": [
+    "img/crocidura-russula_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/crocidura-russula_1.jpg",
+     "autor": "Donald Davesne",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/246032343"
+    },
+    {
+     "src": "web/crocidura-russula_2.jpg",
+     "autor": "Carles Pastor",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/4673037"
+    },
+    {
+     "src": "web/crocidura-russula_3.jpg",
+     "autor": "frangp",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/271758314"
+    },
+    {
+     "src": "web/crocidura-russula_4.jpg",
+     "autor": "Emily Turteltaub Nelson",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/229913984"
+    },
+    {
+     "src": "web/crocidura-russula_5.jpg",
+     "autor": "Michel Langeveld",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/76461792"
+    },
+    {
+     "src": "web/crocidura-russula_6.jpg",
+     "autor": "Sylvain Montagner",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/175343095"
+    },
+    {
+     "src": "web/crocidura-russula_7.jpg",
+     "autor": "Bernd De Bosscher",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/371749674"
+    },
+    {
+     "src": "web/crocidura-russula_8.jpg",
+     "autor": "tomas_kay",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/130281030"
+    }
+   ]
+  },
+  {
+   "id": "galemys-pyrenaicus",
+   "comun": "Desmán ibérico",
+   "alternativos": [
+    "Desmán"
+   ],
+   "cientifico": "Galemys pyrenaicus",
+   "orden": "Eulipotyphla",
+   "familia": "Talpidae",
+   "rasgos": [
+    "Trompa larga, móvil y aplanada muy característica.",
+    "Patas traseras palmeadas y cola larga comprimida lateralmente.",
+    "Pelaje denso e impermeable con reflejos metálicos.",
+    "Endemismo ibérico ligado a arroyos limpios de montaña.",
+    "Nota: hocico en trompa."
+   ],
+   "imagenes": [
+    "img/galemys-pyrenaicus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/galemys-pyrenaicus_1.jpg",
+     "autor": "Thomas Galewski",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/107717774"
+    },
+    {
+     "src": "web/galemys-pyrenaicus_2.jpg",
+     "autor": "Adrien Jailloux",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/336120367"
+    }
+   ]
+  },
+  {
+   "id": "talpa-occidentalis",
+   "comun": "Topo ibérico",
+   "alternativos": [],
+   "cientifico": "Talpa occidentalis",
+   "orden": "Eulipotyphla",
+   "familia": "Talpidae",
+   "rasgos": [
+    "Manos delanteras sobredesarrolladas en forma de pala.",
+    "Ojos vestigiales ocultos bajo una membrana de piel.",
+    "Pelaje denso aterciopelado de color negro brillante.",
+    "Hocico alargado y móvil desprovisto de pelo."
+   ],
+   "imagenes": [
+    "img/talpa-occidentalis_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/talpa-occidentalis_1.jpg",
+     "autor": "zebedeugalinha",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/362832003"
+    },
+    {
+     "src": "web/talpa-occidentalis_2.jpg",
+     "autor": "zebedeugalinha",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/367443224"
+    },
+    {
+     "src": "web/talpa-occidentalis_3.jpg",
+     "autor": "Martiño Cabana Otero",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/227569348"
+    },
+    {
+     "src": "web/talpa-occidentalis_4.jpg",
+     "autor": "Kylie Etter",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/279754925"
+    },
+    {
+     "src": "web/talpa-occidentalis_5.jpg",
+     "autor": "Luis Ferreira",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/182334958"
+    },
+    {
+     "src": "web/talpa-occidentalis_6.jpg",
+     "autor": "Igor Lérias",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/72433817"
+    },
+    {
+     "src": "web/talpa-occidentalis_7.jpg",
+     "autor": "franciscodocampo",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/111520599"
+    },
+    {
+     "src": "web/talpa-occidentalis_8.jpg",
+     "autor": "Duarte Frade",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/145350239"
+    }
+   ]
   }
  ]
 }
