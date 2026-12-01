@@ -2728,6 +2728,972 @@
      "fuente": "https://www.inaturalist.org/observations/145350239"
     }
    ]
+  },
+  {
+   "id": "oryctolagus-cuniculus",
+   "comun": "Conejo común",
+   "alternativos": [
+    "Conejo",
+    "Conejo europeo"
+   ],
+   "cientifico": "Oryctolagus cuniculus",
+   "orden": "Lagomorpha",
+   "familia": "Leporidae",
+   "rasgos": [
+    "Orejas más cortas que la longitud de la cabeza.",
+    "Sin mancha negra nítida en el extremo de las orejas.",
+    "Patas traseras cortas; desplazamiento a saltos breves.",
+    "Ojo oscuro y silueta redondeada en reposo."
+   ],
+   "imagenes": [
+    "img/oryctolagus-cuniculus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/oryctolagus-cuniculus_1.jpg",
+     "autor": "Alexis Lours",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/83624539"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_2.jpg",
+     "autor": "Jacqui Geux",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/3776077"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_3.jpg",
+     "autor": "Yves Bas",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/126483868"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_4.jpg",
+     "autor": "Marco Mussita",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/110774552"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_5.jpg",
+     "autor": "Iona",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/162564767"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_6.jpg",
+     "autor": "Karina M. Torres",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/386063215"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_7.jpg",
+     "autor": "Alexis Lours",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/279731064"
+    },
+    {
+     "src": "web/oryctolagus-cuniculus_8.jpg",
+     "autor": "B. Phalan",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/120010634"
+    }
+   ]
+  },
+  {
+   "id": "lepus-granatensis",
+   "comun": "Liebre ibérica",
+   "alternativos": [
+    "Liebre"
+   ],
+   "cientifico": "Lepus granatensis",
+   "orden": "Lagomorpha",
+   "familia": "Leporidae",
+   "rasgos": [
+    "Orejas muy largas (mayores que la cabeza) con punta negra nítida.",
+    "Extremidades traseras muy largas adaptadas a la carrera veloz.",
+    "Marcadas manchas blancas en los muslos y zona ventral.",
+    "Iris de color ámbar claro."
+   ],
+   "imagenes": [
+    "img/lepus-granatensis_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/lepus-granatensis_1.jpg",
+     "autor": "Paulo Caseirito",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/257494016"
+    },
+    {
+     "src": "web/lepus-granatensis_2.jpg",
+     "autor": "euqirneto",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/78266702"
+    },
+    {
+     "src": "web/lepus-granatensis_3.jpg",
+     "autor": "Nuno Fialho",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/120732467"
+    },
+    {
+     "src": "web/lepus-granatensis_4.jpg",
+     "autor": "Demian Hiß",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/332201590"
+    },
+    {
+     "src": "web/lepus-granatensis_5.jpg",
+     "autor": "Nuno Fialho",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/140497302"
+    },
+    {
+     "src": "web/lepus-granatensis_6.jpg",
+     "autor": "João Lima",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/390521236"
+    },
+    {
+     "src": "web/lepus-granatensis_7.jpg",
+     "autor": "euqirneto",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/61757360"
+    },
+    {
+     "src": "web/lepus-granatensis_8.jpg",
+     "autor": "Nuno Fialho",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/120732474"
+    }
+   ]
+  },
+  {
+   "id": "equus-ferus-caballus",
+   "comun": "Caballo",
+   "alternativos": [
+    "Caballo feral",
+    "Caballo doméstico"
+   ],
+   "cientifico": "Equus ferus caballus",
+   "orden": "Perissodactyla",
+   "nombre_inat": "Equus caballus",
+   "familia": "Equidae",
+   "rasgos": [
+    "Ungulado con un solo casco córneo en cada extremidad.",
+    "Orejas cortas y cola poblada de crines desde la raíz.",
+    "Perfil nasal recto o ligeramente cóncavo según la raza.",
+    "Razas asilvestradas (Pottoka, Asturcón) en el norte."
+   ],
+   "imagenes": [
+    "img/equus-ferus-caballus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/equus-ferus-caballus_1.jpg",
+     "autor": "Meghan Cassidy",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/29591883"
+    },
+    {
+     "src": "web/equus-ferus-caballus_2.jpg",
+     "autor": "Valentín Alfano",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/224912026"
+    },
+    {
+     "src": "web/equus-ferus-caballus_3.jpg",
+     "autor": "george_vaughan",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/147946047"
+    },
+    {
+     "src": "web/equus-ferus-caballus_4.jpg",
+     "autor": "Lucas Schrader",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/171128534"
+    },
+    {
+     "src": "web/equus-ferus-caballus_5.jpg",
+     "autor": "John Krampl",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/61858839"
+    },
+    {
+     "src": "web/equus-ferus-caballus_6.jpg",
+     "autor": "abotto",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/335408262"
+    },
+    {
+     "src": "web/equus-ferus-caballus_7.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/147879577"
+    },
+    {
+     "src": "web/equus-ferus-caballus_8.jpg",
+     "autor": "Patty Mitchum",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/30383317"
+    }
+   ]
+  },
+  {
+   "id": "equus-africanus-asinus",
+   "comun": "Asno doméstico",
+   "alternativos": [
+    "Asno",
+    "Burro"
+   ],
+   "cientifico": "Equus africanus asinus",
+   "orden": "Perissodactyla",
+   "nombre_inat": "Equus asinus",
+   "familia": "Equidae",
+   "rasgos": [
+    "Orejas marcadamente largas y gran movilidad cefálica.",
+    "Cola terminada en un mechón final (no poblada desde raíz).",
+    "Frecuente banda oscura escapular (cruz de San Andrés).",
+    "Perfil nasal recto; tamaño menor que el caballo."
+   ],
+   "imagenes": [
+    "img/equus-africanus-asinus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/equus-africanus-asinus_1.jpg",
+     "autor": "David Rankin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/320769254"
+    },
+    {
+     "src": "web/equus-africanus-asinus_2.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/39643415"
+    },
+    {
+     "src": "web/equus-africanus-asinus_3.jpg",
+     "autor": "CK2AZ",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/15672048"
+    },
+    {
+     "src": "web/equus-africanus-asinus_4.jpg",
+     "autor": "tlaloc27",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/10062352"
+    },
+    {
+     "src": "web/equus-africanus-asinus_5.jpg",
+     "autor": "Daniel McNair",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/343582839"
+    },
+    {
+     "src": "web/equus-africanus-asinus_6.jpg",
+     "autor": "Tony Rebelo",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/219191632"
+    },
+    {
+     "src": "web/equus-africanus-asinus_7.jpg",
+     "autor": "Tim Messick",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/113121539"
+    },
+    {
+     "src": "web/equus-africanus-asinus_8.jpg",
+     "autor": "Terra Nova",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/263546922"
+    }
+   ]
+  },
+  {
+   "id": "macaca-sylvanus",
+   "comun": "Macaco de Gibraltar",
+   "alternativos": [
+    "Macaco de Berbería",
+    "Mono de Gibraltar"
+   ],
+   "cientifico": "Macaca sylvanus",
+   "orden": "Primates",
+   "familia": "Cercopithecidae",
+   "rasgos": [
+    "Único primate silvestre de Europa; carece de cola.",
+    "Rostro rosado y pelaje denso ocre-grisáceo.",
+    "Extremidades fuertes adaptadas a trepar por riscos.",
+    "Población relicta/asilvestrada en el Peñón de Gibraltar."
+   ],
+   "imagenes": [
+    "img/macaca-sylvanus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/macaca-sylvanus_1.jpg",
+     "autor": "Reuven Martin",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/9299960"
+    },
+    {
+     "src": "web/macaca-sylvanus_2.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/279255310"
+    },
+    {
+     "src": "web/macaca-sylvanus_3.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/279255206"
+    },
+    {
+     "src": "web/macaca-sylvanus_4.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/166781065"
+    },
+    {
+     "src": "web/macaca-sylvanus_5.jpg",
+     "autor": "Adrien Jailloux",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/259694622"
+    },
+    {
+     "src": "web/macaca-sylvanus_6.jpg",
+     "autor": "Dan Schofield",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/242959620"
+    },
+    {
+     "src": "web/macaca-sylvanus_7.jpg",
+     "autor": "Oleg Kosterin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/105104671"
+    },
+    {
+     "src": "web/macaca-sylvanus_8.jpg",
+     "autor": "Mourad Harzallah",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/283425018"
+    }
+   ]
+  },
+  {
+   "id": "castor-fiber",
+   "comun": "Castor europeo",
+   "alternativos": [
+    "Castor"
+   ],
+   "cientifico": "Castor fiber",
+   "orden": "Rodentia",
+   "familia": "Castoridae",
+   "rasgos": [
+    "Cola inconfundible: ancha, plana y escamosa en forma de pala.",
+    "Pies traseros palmeados e incisivos naranjas hipertrofiados.",
+    "Pelaje denso impermeable marrón-chocolate.",
+    "Población reintroducida en la cuenca del Ebro."
+   ],
+   "imagenes": [
+    "img/castor-fiber_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/castor-fiber_1.jpg",
+     "autor": "Jane Concannon",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/154712668"
+    },
+    {
+     "src": "web/castor-fiber_2.jpg",
+     "autor": "Nicolás Tamargo",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/73873038"
+    },
+    {
+     "src": "web/castor-fiber_3.jpg",
+     "autor": "dustyshoes",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/115588908"
+    },
+    {
+     "src": "web/castor-fiber_4.jpg",
+     "autor": "Daniel Ellehammer Larsen",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/155638718"
+    },
+    {
+     "src": "web/castor-fiber_5.jpg",
+     "autor": "Nicolás Tamargo",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/75205370"
+    },
+    {
+     "src": "web/castor-fiber_6.jpg",
+     "autor": "Nicolás Tamargo",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/75209326"
+    },
+    {
+     "src": "web/castor-fiber_7.jpg",
+     "autor": "Valentin Moser",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/149233230"
+    },
+    {
+     "src": "web/castor-fiber_8.jpg",
+     "autor": "František Pinc",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/29520946"
+    }
+   ]
+  },
+  {
+   "id": "arvicola-sapidus",
+   "comun": "Rata de agua",
+   "alternativos": [],
+   "cientifico": "Arvicola sapidus",
+   "orden": "Rodentia",
+   "familia": "Cricetidae",
+   "rasgos": [
+    "Hocico muy romo y redondeado; orejas ocultas en el pelo.",
+    "Cola larga (supera la mitad del cuerpo) y peluda.",
+    "Sin membranas interdigitales pese a su vida acuática.",
+    "Ligada a riberas con densa vegetación helofítica.",
+    "Nota: las orejas casi no se ven."
+   ],
+   "imagenes": [
+    "img/arvicola-sapidus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/arvicola-sapidus_1.jpg",
+     "autor": "Nico Hernandez",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/52924953"
+    },
+    {
+     "src": "web/arvicola-sapidus_2.jpg",
+     "autor": "Benoit NABHOLZ",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/4541180"
+    },
+    {
+     "src": "web/arvicola-sapidus_3.jpg",
+     "autor": "Antón David Pérez Rodríguez",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/360158685"
+    },
+    {
+     "src": "web/arvicola-sapidus_4.jpg",
+     "autor": "Thomas Galewski",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/55173888"
+    },
+    {
+     "src": "web/arvicola-sapidus_5.jpg",
+     "autor": "Steven Lamonde",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/324852884"
+    },
+    {
+     "src": "web/arvicola-sapidus_6.jpg",
+     "autor": "Lucas Benaiche",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/331671037"
+    },
+    {
+     "src": "web/arvicola-sapidus_7.jpg",
+     "autor": "Adrien Cozannet",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/342353210"
+    },
+    {
+     "src": "web/arvicola-sapidus_8.jpg",
+     "autor": "José Antonio León Mangado",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/374243504"
+    }
+   ]
+  },
+  {
+   "id": "eliomys-quercinus",
+   "comun": "Lirón careto",
+   "alternativos": [],
+   "cientifico": "Eliomys quercinus",
+   "orden": "Rodentia",
+   "familia": "Gliridae",
+   "rasgos": [
+    "Antifaz de pelo negro muy marcado alrededor de los ojos.",
+    "Cola larga que termina en un penacho blanco y negro.",
+    "Grandes orejas membranosas y ojos oscuros saltones.",
+    "Vientre blanco puro y dorso pardo-rojizo."
+   ],
+   "imagenes": [
+    "img/eliomys-quercinus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/eliomys-quercinus_1.jpg",
+     "autor": "Thomas Galewski",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/403958843"
+    },
+    {
+     "src": "web/eliomys-quercinus_2.jpg",
+     "autor": "Alexis_lsu",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/129317913"
+    },
+    {
+     "src": "web/eliomys-quercinus_3.jpg",
+     "autor": "Claude Kolwelter",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/70958726"
+    },
+    {
+     "src": "web/eliomys-quercinus_4.jpg",
+     "autor": "Михаил Языков",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/147620984"
+    },
+    {
+     "src": "web/eliomys-quercinus_5.jpg",
+     "autor": "Luis Correia",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/110888703"
+    },
+    {
+     "src": "web/eliomys-quercinus_6.jpg",
+     "autor": "Alexis_lsu",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/127815168"
+    },
+    {
+     "src": "web/eliomys-quercinus_7.jpg",
+     "autor": "Sandrine D'Hooge",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/128757450"
+    },
+    {
+     "src": "web/eliomys-quercinus_8.jpg",
+     "autor": "franciscodocampo",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/45524202"
+    }
+   ]
+  },
+  {
+   "id": "glis-glis",
+   "comun": "Lirón gris",
+   "alternativos": [],
+   "cientifico": "Glis glis",
+   "orden": "Rodentia",
+   "familia": "Gliridae",
+   "rasgos": [
+    "Pelaje denso de color gris plateado uniforme.",
+    "Cola completamente tupida, similar a la de una ardilla.",
+    "Ojos grandes rodeados por un fino anillo negro poco extendido.",
+    "Hábitos nocturnos ligados a bosques caducifolios (hayedos).",
+    "Nota: sin antifaz."
+   ],
+   "imagenes": [
+    "img/glis-glis_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/glis-glis_1.jpg",
+     "autor": "Kazimieras Martinaitis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/38826834"
+    },
+    {
+     "src": "web/glis-glis_2.jpg",
+     "autor": "Kazimieras Martinaitis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/325329738"
+    },
+    {
+     "src": "web/glis-glis_3.jpg",
+     "autor": "SteveM4560",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/188241309"
+    },
+    {
+     "src": "web/glis-glis_4.jpg",
+     "autor": "Kazimieras Martinaitis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/185109114"
+    },
+    {
+     "src": "web/glis-glis_5.jpg",
+     "autor": "Mattia Menchetti",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/1881490"
+    },
+    {
+     "src": "web/glis-glis_6.jpg",
+     "autor": "Markéta Žlebková",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/182970273"
+    },
+    {
+     "src": "web/glis-glis_7.jpg",
+     "autor": "gwynmwilliams",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/191883886"
+    },
+    {
+     "src": "web/glis-glis_8.jpg",
+     "autor": "Kazimieras Martinaitis",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/41923627"
+    }
+   ]
+  },
+  {
+   "id": "apodemus-sylvaticus",
+   "comun": "Ratón de campo",
+   "alternativos": [],
+   "cientifico": "Apodemus sylvaticus",
+   "orden": "Rodentia",
+   "familia": "Muridae",
+   "rasgos": [
+    "Ojos y orejas proporcionalmente muy desarrollados.",
+    "Cola larga, igual o superior a la longitud del cuerpo.",
+    "Dorso pardo-rojizo y vientre blanco puro contrastado.",
+    "Mancha amarillenta frecuente en la zona del pecho.",
+    "Nota: más rojizo que el ratón casero."
+   ],
+   "imagenes": [
+    "img/apodemus-sylvaticus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/apodemus-sylvaticus_1.jpg",
+     "autor": "franktl",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/343780139"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_2.jpg",
+     "autor": "Codrin Bucur",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/396343069"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_3.jpg",
+     "autor": "Katrin Simon",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/223765680"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_4.jpg",
+     "autor": "Iain Robson",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/73230843"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_5.jpg",
+     "autor": "Gustaf Fredell",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/388223879"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_6.jpg",
+     "autor": "Donald Hobern",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/4066339"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_7.jpg",
+     "autor": "Clare Edwards",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/348372578"
+    },
+    {
+     "src": "web/apodemus-sylvaticus_8.jpg",
+     "autor": "Igor Balashov",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/84421992"
+    }
+   ]
+  },
+  {
+   "id": "mus-musculus",
+   "comun": "Ratón casero",
+   "alternativos": [
+    "Ratón doméstico"
+   ],
+   "cientifico": "Mus musculus",
+   "orden": "Rodentia",
+   "familia": "Muridae",
+   "rasgos": [
+    "Cola tan larga o más que la longitud cabeza-cuerpo.",
+    "Dorso gris-pardo uniforme; vientre grisáceo sucio.",
+    "Incisivos superiores con una muesca en el borde interno.",
+    "Comensal estricto ligado a núcleos urbanos y granjas.",
+    "Nota: más oscuro que el ratón de campo."
+   ],
+   "imagenes": [
+    "img/mus-musculus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/mus-musculus_1.jpg",
+     "autor": "Tony Wills",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/972318"
+    },
+    {
+     "src": "web/mus-musculus_2.jpg",
+     "autor": "Carrie Seltzer",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/37128761"
+    },
+    {
+     "src": "web/mus-musculus_3.jpg",
+     "autor": "Vijay Barve",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/9267037"
+    },
+    {
+     "src": "web/mus-musculus_4.jpg",
+     "autor": "Carrie Seltzer",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/185636752"
+    },
+    {
+     "src": "web/mus-musculus_5.jpg",
+     "autor": "Mike B",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/106021198"
+    },
+    {
+     "src": "web/mus-musculus_6.jpg",
+     "autor": "Justin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/137177558"
+    },
+    {
+     "src": "web/mus-musculus_7.jpg",
+     "autor": "Jeremy Gilmore",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/41682538"
+    },
+    {
+     "src": "web/mus-musculus_8.jpg",
+     "autor": "Joshua",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/144838707"
+    }
+   ]
+  },
+  {
+   "id": "rattus-norvegicus",
+   "comun": "Rata parda",
+   "alternativos": [],
+   "cientifico": "Rattus norvegicus",
+   "orden": "Rodentia",
+   "familia": "Muridae",
+   "rasgos": [
+    "Cola más corta que la longitud cabeza-cuerpo.",
+    "Hocico romo y orejas pequeñas cubiertas de pelo fino.",
+    "Cuerpo robusto y pesado de hábitos cavadores.",
+    "Orejas no alcanzan el ojo al doblarlas hacia delante."
+   ],
+   "imagenes": [
+    "img/rattus-norvegicus_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/rattus-norvegicus_1.jpg",
+     "autor": "Mara Christensen",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/69139935"
+    },
+    {
+     "src": "web/rattus-norvegicus_2.jpg",
+     "autor": "Juan Carlos Caicedo Hernández",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/133708756"
+    },
+    {
+     "src": "web/rattus-norvegicus_3.jpg",
+     "autor": "Gabriele Vaudano",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/101631348"
+    },
+    {
+     "src": "web/rattus-norvegicus_4.jpg",
+     "autor": "Tony Wills",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/975991"
+    },
+    {
+     "src": "web/rattus-norvegicus_5.jpg",
+     "autor": "Tony Wills",
+     "licencia": "CC BY-SA",
+     "fuente": "https://www.inaturalist.org/observations/974739"
+    },
+    {
+     "src": "web/rattus-norvegicus_6.jpg",
+     "autor": "Steven Bodzin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/35935742"
+    },
+    {
+     "src": "web/rattus-norvegicus_7.jpg",
+     "autor": "Guerric Haché",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/257944939"
+    },
+    {
+     "src": "web/rattus-norvegicus_8.jpg",
+     "autor": "Mirko Schoenitz",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/31567560"
+    }
+   ]
+  },
+  {
+   "id": "sciurus-vulgaris",
+   "comun": "Ardilla roja",
+   "alternativos": [
+    "Ardilla"
+   ],
+   "cientifico": "Sciurus vulgaris",
+   "orden": "Rodentia",
+   "familia": "Sciuridae",
+   "rasgos": [
+    "Cola muy larga y tupida utilizada para el equilibrio.",
+    "Orejas con pinceles de pelo visibles en invierno.",
+    "Pelaje rojizo o pardo con el vientre blanco nítido.",
+    "Garras curvadas para la vida estrictamente arborícola."
+   ],
+   "imagenes": [
+    "img/sciurus-vulgaris_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/sciurus-vulgaris_1.jpg",
+     "autor": "carnifex",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/111954567"
+    },
+    {
+     "src": "web/sciurus-vulgaris_2.jpg",
+     "autor": "carnifex",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/42564937"
+    },
+    {
+     "src": "web/sciurus-vulgaris_3.jpg",
+     "autor": "Evgenij Samarin",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/122925658"
+    },
+    {
+     "src": "web/sciurus-vulgaris_4.jpg",
+     "autor": "Лия",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/140751809"
+    },
+    {
+     "src": "web/sciurus-vulgaris_5.jpg",
+     "autor": "Natalya Ivanova",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/7418172"
+    },
+    {
+     "src": "web/sciurus-vulgaris_6.jpg",
+     "autor": "carnifex",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/18481094"
+    },
+    {
+     "src": "web/sciurus-vulgaris_7.jpg",
+     "autor": "Sofia Voynovskaya",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/340618392"
+    },
+    {
+     "src": "web/sciurus-vulgaris_8.jpg",
+     "autor": "Radu Teodoreanu",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/336664908"
+    }
+   ]
+  },
+  {
+   "id": "marmota-marmota",
+   "comun": "Marmota alpina",
+   "alternativos": [
+    "Marmota"
+   ],
+   "cientifico": "Marmota marmota",
+   "orden": "Rodentia",
+   "familia": "Sciuridae",
+   "rasgos": [
+    "Roedor de gran tamaño y complexión masiva.",
+    "Pelaje denso gris-amarillento con cabeza plana oscura.",
+    "Orejas muy cortas y peludas; hibernación muy prolongada.",
+    "Introducida en los Pirineos en praderas alpinas de altura."
+   ],
+   "imagenes": [
+    "img/marmota-marmota_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/marmota-marmota_1.jpg",
+     "autor": "Nils",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/223075477"
+    },
+    {
+     "src": "web/marmota-marmota_2.jpg",
+     "autor": "Christoph Moning",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/38052394"
+    },
+    {
+     "src": "web/marmota-marmota_3.jpg",
+     "autor": "Patrick Hacker",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/195303251"
+    },
+    {
+     "src": "web/marmota-marmota_4.jpg",
+     "autor": "Patrick Le Mao",
+     "licencia": "CC0",
+     "fuente": "https://www.inaturalist.org/observations/141463145"
+    },
+    {
+     "src": "web/marmota-marmota_5.jpg",
+     "autor": "Yves Bas",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/139739404"
+    },
+    {
+     "src": "web/marmota-marmota_6.jpg",
+     "autor": "Elias",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/179010621"
+    },
+    {
+     "src": "web/marmota-marmota_7.jpg",
+     "autor": "Etienne BONINO",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/88503671"
+    },
+    {
+     "src": "web/marmota-marmota_8.jpg",
+     "autor": "Jan Ebr &amp; Ivana Ebrová",
+     "licencia": "CC BY",
+     "fuente": "https://www.inaturalist.org/observations/69881838"
+    }
+   ]
   }
  ]
 }
