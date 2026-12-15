@@ -68,6 +68,13 @@ h2 { font-size: 1.1rem; margin: 20px 0 10px; }
   border-radius: var(--radio); padding: 14px 16px; cursor: pointer;
 }
 .opcion { margin-top: 12px; background: transparent; }
+.grupo-item {
+  display: flex; align-items: center; gap: 12px; margin: 14px 0 2px; padding: 0 4px;
+  font-weight: 700; font-size: .95rem; text-transform: uppercase; letter-spacing: .05em; color: var(--tenue);
+  cursor: pointer;
+}
+.grupo-item input { width: 20px; height: 20px; accent-color: var(--acento); }
+.lista-clases .grupo-item:first-child { margin-top: 0; }
 .clase-item input, .opcion input { width: 22px; height: 22px; accent-color: var(--acento); }
 .clase-item .nombre { font-weight: 600; flex: 1; }
 .clase-item .num { color: var(--tenue); font-size: .9rem; }

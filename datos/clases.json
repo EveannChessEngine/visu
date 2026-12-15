@@ -46,6 +46,7 @@
    "id": "osteoicteos",
    "clase": "Osteíctios",
    "grupo": "Cordados",
+   "orden": 0,
    "total": 31
   },
   {
@@ -65,6 +66,41 @@
    "clase": "Thaliacea",
    "grupo": "Cordados",
    "total": 2
+  },
+  {
+   "id": "min-elementos-nativos",
+   "clase": "Elementos nativos",
+   "grupo": "Minerales",
+   "orden": 1,
+   "total": 6
+  },
+  {
+   "id": "min-sulfuros",
+   "clase": "Sulfuros y sulfosales",
+   "grupo": "Minerales",
+   "orden": 2,
+   "total": 8
+  },
+  {
+   "id": "min-haluros",
+   "clase": "Haluros",
+   "grupo": "Minerales",
+   "orden": 3,
+   "total": 4
+  },
+  {
+   "id": "min-oxidos",
+   "clase": "Óxidos e hidróxidos",
+   "grupo": "Minerales",
+   "orden": 4,
+   "total": 5
+  },
+  {
+   "id": "min-carbonatos",
+   "clase": "Carbonatos y nitratos",
+   "grupo": "Minerales",
+   "orden": 5,
+   "total": 6
   }
  ]
 }

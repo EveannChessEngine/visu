@@ -9,6 +9,7 @@
   "Peces óseos"
  ],
  "grupo": "Cordados",
+ "tipo": "especie",
  "fichas": [
   {
    "id": "acipenser-sturio",

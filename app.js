@@ -86,22 +86,54 @@ async function cargarIndice() {
   }
   const seleccion = leer(CLAVE_SELECCION, null);
   cont.innerHTML = "";
+  // Las clases se agrupan (Cordados, Minerales…) con un encabezado que marca o desmarca todo el grupo.
+  let grupoActual = null;
   for (const c of indiceClases) {
+    if (c.grupo !== grupoActual) {
+      grupoActual = c.grupo;
+      const h = document.createElement("label");
+      h.className = "grupo-item";
+      h.innerHTML = '<input type="checkbox" class="grupo-check"><span></span>';
+      h.querySelector("span").textContent = grupoActual || "Otras";
+      h.querySelector("input").dataset.grupo = grupoActual;
+      cont.appendChild(h);
+    }
     const label = document.createElement("label");
     label.className = "clase-item";
+    label.dataset.grupo = c.grupo;
     const marcada = seleccion ? seleccion.includes(c.id) : true;
     label.innerHTML = `<input type="checkbox" value="${c.id}" ${marcada ? "checked" : ""}>
       <span class="nombre"></span><span class="num">${c.total} fichas</span>`;
-    label.querySelector(".nombre").textContent = c.clase + (c.grupo ? ` · ${c.grupo}` : "");
+    label.querySelector(".nombre").textContent = c.clase;
     cont.appendChild(label);
   }
-  cont.addEventListener("change", actualizarBotonEmpezar);
-  actualizarBotonEmpezar();
+  cont.addEventListener("change", (e) => {
+    if (e.target.classList.contains("grupo-check")) {
+      const g = e.target.dataset.grupo;
+      cont.querySelectorAll(`.clase-item`).forEach((l) => {
+        if (l.dataset.grupo === g) l.querySelector("input").checked = e.target.checked;
+      });
+    }
+    sincronizarGrupos();
+  });
+  sincronizarGrupos();
   actualizarResumen();
 }
 
+// El check del grupo refleja si están marcadas todas, ninguna o algunas de sus clases.
+function sincronizarGrupos() {
+  document.querySelectorAll("#lista-clases .grupo-check").forEach((gc) => {
+    const hijos = [...document.querySelectorAll("#lista-clases .clase-item")]
+      .filter((l) => l.dataset.grupo === gc.dataset.grupo).map((l) => l.querySelector("input"));
+    const n = hijos.filter((i) => i.checked).length;
+    gc.checked = n === hijos.length;
+    gc.indeterminate = n > 0 && n < hijos.length;
+  });
+  actualizarBotonEmpezar();
+}
+
 function clasesMarcadas() {
-  return [...document.querySelectorAll("#lista-clases input:checked")].map((i) => i.value);
+  return [...document.querySelectorAll("#lista-clases .clase-item input:checked")].map((i) => i.value);
 }
 
 function actualizarBotonEmpezar() {
@@ -132,7 +164,8 @@ async function empezar() {
   for (const id of ids) {
     const datos = await cargarClase(id);
     for (const f of datos.fichas) {
-      tarjetas.push({ ...f, clave: `${id}/${f.id}`, base: `datos/${id}/`, clase: datos.clase, sinonimos_clase: datos.sinonimos_clase || [] });
+      tarjetas.push({ ...f, clave: `${id}/${f.id}`, base: `datos/${id}/`, clase: datos.clase,
+        sinonimos_clase: datos.sinonimos_clase || [], tipo: datos.tipo || "especie" });
     }
   }
   if ($("opt-falladas").checked) {
@@ -172,10 +205,16 @@ function siguiente() {
   actual.fotos = barajar(t.fotos);
   fotoIdx = 0;
   pintarFoto();
-  for (const id of ["r-comun", "r-cientifico", "r-clase"]) {
+  for (const id of CAMPOS) {
     const inp = $(id);
     inp.value = ""; inp.className = id === "r-cientifico" ? "cursiva" : ""; inp.disabled = false;
   }
+  // Especies: nombre común + científico + clase. Minerales: nombre + fórmula (si es sencilla).
+  const visibles = camposVisibles(t);
+  for (const id of CAMPOS) $("lbl-" + id.slice(2)).hidden = !visibles.includes(id);
+  $("txt-comun").textContent = t.tipo === "mineral" ? "Nombre del mineral" : "Nombre común";
+  $("r-clase").enterKeyHint = "done";
+  visibles.forEach((id, i) => { $(id).enterKeyHint = i === visibles.length - 1 ? "done" : "next"; });
   $("form-respuesta").querySelector(".acciones").hidden = false;
   $("resultado").hidden = true;
   actualizarMarcador();
@@ -240,13 +279,41 @@ function aceptadosComun(t) {
   return [...set];
 }
 
+const CAMPOS = ["r-comun", "r-cientifico", "r-formula", "r-clase"];
+
+function camposVisibles(t) {
+  if (t.tipo === "mineral") return t.preguntar_formula ? ["r-comun", "r-formula"] : ["r-comun"];
+  return ["r-comun", "r-cientifico", "r-clase"];
+}
+
+// Fórmulas: se ignoran espacios y subíndices (Fe2O3 = Fe₂O₃), pero importan las mayúsculas (Co ≠ CO).
+function normalizarFormula(s) {
+  return (s || "")
+    .replace(/[₀-₉]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48))
+    .replace(/[·•∙*]/g, ".")
+    .replace(/\s+/g, "");
+}
+
+function compararFormula(respuesta, validas) {
+  const r = normalizarFormula(respuesta);
+  if (!r) return "ko";
+  return validas.some((v) => normalizarFormula(v) === r) ? "ok" : "ko";
+}
+
 function comprobar(rendirse) {
   const t = actual.tarjeta;
-  const campos = [
-    { id: "r-comun", nombre: "Nombre común", correcto: t.comun, estado: rendirse ? "ko" : comparar($("r-comun").value, aceptadosComun(t)) },
-    { id: "r-cientifico", nombre: "Nombre científico", correcto: t.cientifico, estado: rendirse ? "ko" : comparar($("r-cientifico").value, [t.cientifico]) },
-    { id: "r-clase", nombre: "Clase", correcto: t.clase, estado: rendirse ? "ko" : comparar($("r-clase").value.replace(/^\s*clase\s+/i, ""), [t.clase, ...t.sinonimos_clase]) },
-  ];
+  const mineral = t.tipo === "mineral";
+  const todos = {
+    "r-comun": { nombre: mineral ? "Nombre" : "Nombre común", correcto: t.comun,
+      estado: () => comparar($("r-comun").value, aceptadosComun(t)) },
+    "r-cientifico": { nombre: "Nombre científico", correcto: t.cientifico,
+      estado: () => comparar($("r-cientifico").value, [t.cientifico]) },
+    "r-formula": { nombre: "Fórmula", correcto: t.formula,
+      estado: () => compararFormula($("r-formula").value, [t.formula, ...(t.formulas_validas || [])]) },
+    "r-clase": { nombre: "Clase", correcto: t.clase,
+      estado: () => comparar($("r-clase").value.replace(/^\s*clase\s+/i, ""), [t.clase, ...t.sinonimos_clase]) },
+  };
+  const campos = camposVisibles(t).map((id) => ({ id, ...todos[id], estado: rendirse ? "ko" : todos[id].estado() }));
   const acierto = campos.every((c) => c.estado !== "ko");
 
   const lista = $("comparacion");
@@ -274,12 +341,15 @@ function comprobar(rendirse) {
   $("veredicto").textContent = acierto ? "¡Correcto!" : "No del todo";
   $("veredicto").className = "veredicto " + (acierto ? "bien" : "mal");
   $("f-comun").textContent = t.comun;
-  $("f-cientifico").textContent = t.cientifico;
+  // En minerales la línea bajo el nombre es la fórmula (sin cursiva).
+  $("f-cientifico").textContent = mineral ? "Fórmula: " + (t.formula || "—") : t.cientifico;
+  $("f-cientifico").classList.toggle("cursiva", !mineral);
   $("f-clase").textContent = "Clase: " + t.clase;
   // Algunas clases traen orden y otras subfilo: se muestra lo que haya.
   $("f-orden").textContent = t.orden ? "Orden: " + t.orden : t.subfilo ? "Subfilo: " + t.subfilo : "";
   $("f-orden").hidden = !t.orden && !t.subfilo;
-  $("f-familia").textContent = "Familia: " + t.familia;
+  $("f-familia").textContent = t.familia ? "Familia: " + t.familia : "";
+  $("f-familia").hidden = !t.familia;
   $("f-rasgos").innerHTML = "";
   for (const r of t.rasgos) {
     const li = document.createElement("li");
@@ -320,7 +390,7 @@ function terminar() {
     const li = document.createElement("li");
     li.innerHTML = "<span></span> · <i></i>";
     li.querySelector("span").textContent = t.comun;
-    li.querySelector("i").textContent = t.cientifico;
+    li.querySelector("i").textContent = t.tipo === "mineral" ? (t.formula || "") : t.cientifico;
     ul.appendChild(li);
   }
   mostrar("fin");
@@ -334,10 +404,13 @@ $("btn-siguiente").onclick = siguiente;
 $("btn-saltar").onclick = () => comprobar(true);
 $("form-respuesta").addEventListener("submit", (e) => { e.preventDefault(); comprobar(false); });
 
-// Intro en un campo pasa al siguiente; en el último, comprueba.
-["r-comun", "r-cientifico"].forEach((id, i, arr) => {
+// Intro en un campo pasa al siguiente visible; en el último, comprueba.
+CAMPOS.forEach((id) => {
   $(id).addEventListener("keydown", (e) => {
-    if (e.key === "Enter") { e.preventDefault(); $(i === 0 ? "r-cientifico" : "r-clase").focus(); }
+    if (e.key !== "Enter" || !actual) return;
+    const vis = camposVisibles(actual.tarjeta);
+    const i = vis.indexOf(id);
+    if (i >= 0 && i < vis.length - 1) { e.preventDefault(); $(vis[i + 1]).focus(); }
   });
 });
 

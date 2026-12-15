@@ -1,0 +1,139 @@
+{
+ "id": "min-elementos-nativos",
+ "clase": "Elementos nativos",
+ "sinonimos_clase": [
+  "Elementos nativos",
+  "Elementos"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "azufre",
+   "comun": "Azufre",
+   "alternativos": [],
+   "formula": "S",
+   "preguntar_formula": true,
+   "nombre_en": "Sulfur",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Cristales piramidales o bipiramidales en masas irregulares.",
+    "Brillo graso, sedoso.",
+    "Dureza baja."
+   ],
+   "imagenes": [
+    "img/azufre_1.jpg",
+    "img/azufre_2.jpg",
+    "img/azufre_3.jpg",
+    "img/azufre_4.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "cobre",
+   "comun": "Cobre",
+   "alternativos": [
+    "Cobre nativo"
+   ],
+   "formula": "Cu",
+   "preguntar_formula": true,
+   "nombre_en": "Native copper",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Masivo, dendrítico, filamentoso o en cristales cúbicos deformados.",
+    "Color rojo cobre.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/cobre_1.jpg",
+    "img/cobre_2.jpg",
+    "img/cobre_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "diamante",
+   "comun": "Diamante",
+   "alternativos": [],
+   "formula": "C",
+   "preguntar_formula": true,
+   "nombre_en": "Diamond",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Cristalino, esférico o masivo.",
+    "Incoloro, amarillento, marrón, gris. Menos frecuentemente rosáceo, verde, violeta, anaranjado.",
+    "Brillo adamantino."
+   ],
+   "imagenes": [
+    "img/diamante_1.jpg",
+    "img/diamante_2.jpg",
+    "img/diamante_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "grafito",
+   "comun": "Grafito",
+   "alternativos": [],
+   "formula": "C",
+   "preguntar_formula": true,
+   "nombre_en": "Graphite",
+   "rasgos": [
+    "Sistema hexagonal.",
+    "Hábito laminar, hojoso, radiado, escamoso.",
+    "Color gris plomo.",
+    "Brillo submetálico."
+   ],
+   "imagenes": [
+    "img/grafito_1.jpg",
+    "img/grafito_2.jpg",
+    "img/grafito_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "oro",
+   "comun": "Oro",
+   "alternativos": [
+    "Oro nativo"
+   ],
+   "formula": "Au",
+   "preguntar_formula": true,
+   "nombre_en": "Native gold",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito cúbico, arborescente, en escamas o masivo.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/oro_1.jpg",
+    "img/oro_2.jpg",
+    "img/oro_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "plata",
+   "comun": "Plata",
+   "alternativos": [
+    "Plata nativa"
+   ],
+   "formula": "Ag",
+   "preguntar_formula": true,
+   "nombre_en": "Native silver",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Escamosa, masiva, dendrítica, filamentosa, cristales octaedros y dodecaedros.",
+    "Blanco, grisáceo.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/plata_1.jpg",
+    "img/plata_2.jpg",
+    "img/plata_3.jpg",
+    "img/plata_4.jpg"
+   ],
+   "fotos_web": []
+  }
+ ]
+}

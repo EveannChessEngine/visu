@@ -1,0 +1,179 @@
+{
+ "id": "min-sulfuros",
+ "clase": "Sulfuros y sulfosales",
+ "sinonimos_clase": [
+  "Sulfuros y sulfosales",
+  "Sulfuros",
+  "Sulfosales"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "argentita",
+   "comun": "Argentita",
+   "alternativos": [
+    "Acantita"
+   ],
+   "formula": "Ag₂S",
+   "preguntar_formula": true,
+   "nombre_en": "Acanthite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito en cristales hexaédricos u octaédricos, dendrítica, fibrosa.",
+    "Color negro, gris.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/argentita_1.jpg",
+    "img/argentita_2.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "bornita",
+   "comun": "Bornita",
+   "alternativos": [],
+   "formula": "Cu₅FeS₄",
+   "preguntar_formula": false,
+   "nombre_en": "Bornite",
+   "rasgos": [
+    "Sistema triclínico.",
+    "Hábito granular, masivo.",
+    "Color cobre, marrón, púrpura, irisado.",
+    "Brillo metálico.",
+    "Nota: iridiscencia."
+   ],
+   "imagenes": [
+    "img/bornita_1.jpg",
+    "img/bornita_2.jpg",
+    "img/bornita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "calcopirita",
+   "comun": "Calcopirita",
+   "alternativos": [],
+   "formula": "CuFeS₂",
+   "preguntar_formula": true,
+   "nombre_en": "Chalcopyrite",
+   "rasgos": [
+    "Sistema tetragonal.",
+    "Agregados masivos.",
+    "Amarillento, verdoso.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/calcopirita_1.jpg",
+    "img/calcopirita_2.jpg",
+    "img/calcopirita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "cinabrio",
+   "comun": "Cinabrio",
+   "alternativos": [],
+   "formula": "HgS",
+   "preguntar_formula": true,
+   "nombre_en": "Cinnabar",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Hábito granular, masivo o tabular.",
+    "Rojizo, violáceo.",
+    "Brillo adamantino a céreo."
+   ],
+   "imagenes": [
+    "img/cinabrio_1.jpg",
+    "img/cinabrio_2.jpg",
+    "img/cinabrio_3.jpg",
+    "img/cinabrio_4.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "esfalerita",
+   "comun": "Esfalerita",
+   "alternativos": [
+    "Blenda"
+   ],
+   "formula": "ZnS",
+   "preguntar_formula": true,
+   "nombre_en": "Sphalerite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito masivo, granular.",
+    "Amarillento, naranja, marrón, negra.",
+    "Brillo resinoso."
+   ],
+   "imagenes": [
+    "img/esfalerita_1.jpg",
+    "img/esfalerita_2.jpg",
+    "img/esfalerita_3.jpg",
+    "img/esfalerita_4.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "galena",
+   "comun": "Galena",
+   "alternativos": [],
+   "formula": "PbS",
+   "preguntar_formula": true,
+   "nombre_en": "Galena",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito cúbico con aristas biseladas, masivo.",
+    "Color gris plomo.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/galena_1.jpg",
+    "img/galena_2.jpg",
+    "img/galena_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "marcasita",
+   "comun": "Marcasita",
+   "alternativos": [],
+   "formula": "FeS₂",
+   "preguntar_formula": true,
+   "nombre_en": "Marcasite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito en cristales tabulares.",
+    "Color blanco estaño, bronce, más pálido que la pirita.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/marcasita_1.jpg",
+    "img/marcasita_2.jpg",
+    "img/marcasita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "pirita",
+   "comun": "Pirita",
+   "alternativos": [],
+   "formula": "FeS₂",
+   "preguntar_formula": true,
+   "nombre_en": "Pyrite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito cúbico, también masivo granuloso.",
+    "Amarillo latón.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/pirita_1.jpg",
+    "img/pirita_2.jpg",
+    "img/pirita_3.jpg"
+   ],
+   "fotos_web": []
+  }
+ ]
+}

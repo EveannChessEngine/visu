@@ -1,0 +1,151 @@
+{
+ "id": "min-carbonatos",
+ "clase": "Carbonatos y nitratos",
+ "sinonimos_clase": [
+  "Carbonatos y nitratos",
+  "Carbonatos",
+  "Nitratos"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "aragonito",
+   "comun": "Aragonito",
+   "alternativos": [],
+   "formula": "CaCO₃",
+   "formulas_validas": [
+    "CO₃Ca"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Aragonite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito columnar, tabular, acicular.",
+    "Marrón, anaranjado, negro, violáceo, azul, blanco.",
+    "Brillo vítreo.",
+    "Nota: forma columnas hexagonales."
+   ],
+   "imagenes": [
+    "img/aragonito_1.jpg",
+    "img/aragonito_2.jpg",
+    "img/aragonito_3.jpg",
+    "img/aragonito_4.jpg",
+    "img/aragonito_5.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "azurita",
+   "comun": "Azurita",
+   "alternativos": [],
+   "formula": "Cu₃(CO₃)₂(OH)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Azurite",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Hábito prismático, tabular, masivo.",
+    "Azul.",
+    "Mate, adamantino."
+   ],
+   "imagenes": [
+    "img/azurita_1.jpg",
+    "img/azurita_2.jpg",
+    "img/azurita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "calcita",
+   "comun": "Calcita",
+   "alternativos": [],
+   "formula": "CaCO₃",
+   "formulas_validas": [
+    "CO₃Ca"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Calcite",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Cristales romboédricos, fibroso, granular.",
+    "Blanco, caramelo.",
+    "Brillo vítreo.",
+    "Nota: tiene muchos hábitos y muchos colores; calcita \"dientes de perro\"."
+   ],
+   "imagenes": [
+    "img/calcita_1.jpg",
+    "img/calcita_2.jpg",
+    "img/calcita_3.jpg",
+    "img/calcita_4.jpg",
+    "img/calcita_5.jpg",
+    "img/calcita_6.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "cerusita",
+   "comun": "Cerusita",
+   "alternativos": [],
+   "formula": "PbCO₃",
+   "formulas_validas": [
+    "CO₃Pb"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Cerussite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito prismático tabular, granular, masivo.",
+    "Incoloro, gris, azul, blanco, negro si inclusiones de galena.",
+    "Brillo diamantino.",
+    "Nota: agregado característico (cristales en estrella)."
+   ],
+   "imagenes": [
+    "img/cerusita_1.jpg",
+    "img/cerusita_2.jpg",
+    "img/cerusita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "dolomita",
+   "comun": "Dolomita",
+   "alternativos": [],
+   "formula": "CaMg(CO₃)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Dolomite",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Hábito masivo, romboédrico.",
+    "Incoloro, rosa, grisáceo, negruzco.",
+    "Brillo vítreo a perlado.",
+    "Nota: colores blancos o rosados; hábito tabular o masivo."
+   ],
+   "imagenes": [
+    "img/dolomita_1.jpg",
+    "img/dolomita_2.jpg",
+    "img/dolomita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "malaquita",
+   "comun": "Malaquita",
+   "alternativos": [],
+   "formula": "Cu₂CO₃(OH)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Malachite",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Hábito masivo, botroidal, estalactítico, granular, fibroso.",
+    "Verde.",
+    "Mate, vítreo, sedoso."
+   ],
+   "imagenes": [
+    "img/malaquita_1.jpg",
+    "img/malaquita_2.jpg",
+    "img/malaquita_3.jpg"
+   ],
+   "fotos_web": []
+  }
+ ]
+}

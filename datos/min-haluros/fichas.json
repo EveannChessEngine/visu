@@ -1,0 +1,107 @@
+{
+ "id": "min-haluros",
+ "clase": "Haluros",
+ "sinonimos_clase": [
+  "Haluros",
+  "Halogenuros"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "carnalita",
+   "comun": "Carnalita",
+   "alternativos": [],
+   "formula": "KMgCl₃·6H₂O",
+   "preguntar_formula": false,
+   "nombre_en": "Carnallite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito masivo, cristales hexagonales.",
+    "Rojizo, anaranjada, blanco amarillento.",
+    "Sabor amargo.",
+    "Brillo graso.",
+    "Nota: lo más típico es el aspecto rojizo."
+   ],
+   "imagenes": [
+    "img/carnalita_1.jpg",
+    "img/carnalita_2.jpg",
+    "img/carnalita_3.jpg",
+    "img/carnalita_4.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "fluorita",
+   "comun": "Fluorita",
+   "alternativos": [
+    "Fluorina"
+   ],
+   "formula": "CaF₂",
+   "preguntar_formula": true,
+   "nombre_en": "Fluorite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito cúbico, octaédrico, masivo.",
+    "Blanco, amarillento, rojo, verdoso, violeta.",
+    "Brillo nacarado."
+   ],
+   "imagenes": [
+    "img/fluorita_1.jpg",
+    "img/fluorita_2.jpg",
+    "img/fluorita_3.jpg",
+    "img/fluorita_4.jpg",
+    "img/fluorita_5.jpg",
+    "img/fluorita_6.jpg",
+    "img/fluorita_7.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "halita",
+   "comun": "Halita",
+   "alternativos": [
+    "Sal gema"
+   ],
+   "formula": "NaCl",
+   "preguntar_formula": true,
+   "nombre_en": "Halite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito cúbico, granular, masivo.",
+    "Incolora, blanca. También azul, púrpura, rosada, amarilla.",
+    "Mate o brillo vítreo."
+   ],
+   "imagenes": [
+    "img/halita_1.jpg",
+    "img/halita_2.jpg",
+    "img/halita_3.jpg",
+    "img/halita_4.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "silvina",
+   "comun": "Silvina",
+   "alternativos": [
+    "Silvita"
+   ],
+   "formula": "KCl",
+   "preguntar_formula": true,
+   "nombre_en": "Sylvite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito granular, cúbico, octaédrico.",
+    "Blanco, amarillento, anaranjado.",
+    "Brillo graso, vítreo.",
+    "Nota: en general más rosada y más masiva que la halita."
+   ],
+   "imagenes": [
+    "img/silvina_1.jpg",
+    "img/silvina_2.jpg",
+    "img/silvina_3.jpg"
+   ],
+   "fotos_web": []
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "id": "min-oxidos",
+ "clase": "Óxidos e hidróxidos",
+ "sinonimos_clase": [
+  "Óxidos e hidróxidos",
+  "Oxidos e hidroxidos",
+  "Óxidos"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "goethita",
+   "comun": "Goethita",
+   "alternativos": [],
+   "formula": "FeO(OH)",
+   "preguntar_formula": false,
+   "nombre_en": "Goethite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Masivo, botroidal, estalactítico, radial, acicular.",
+    "Negro, pardo amarillento, gris.",
+    "Mate a brillo adamantino, sedoso.",
+    "Nota: menos metálico que el hematites."
+   ],
+   "imagenes": [
+    "img/goethita_1.jpg",
+    "img/goethita_2.jpg",
+    "img/goethita_3.jpg",
+    "img/goethita_4.jpg",
+    "img/goethita_5.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "hematites",
+   "comun": "Hematites",
+   "alternativos": [
+    "Oligisto",
+    "Hematites (Oligisto)",
+    "Hematita"
+   ],
+   "formula": "Fe₂O₃",
+   "preguntar_formula": true,
+   "nombre_en": "Hematite",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Masivo, botroidal, hojoso, cristales pseudocúbicos o tabulares, romboédricos, escalenoédricos.",
+    "Negro, gris pardo, rojizo.",
+    "Brillo metálico."
+   ],
+   "imagenes": [
+    "img/hematites_1.jpg",
+    "img/hematites_2.jpg",
+    "img/hematites_3.jpg",
+    "img/hematites_4.jpg",
+    "img/hematites_5.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "magnetita",
+   "comun": "Magnetita",
+   "alternativos": [],
+   "formula": "Fe₃O₄",
+   "preguntar_formula": true,
+   "nombre_en": "Magnetite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Cristales octaédricos, dodecaédricos, granular, masivo.",
+    "Negro, gris oscuro.",
+    "Fuerte magnetismo.",
+    "Brillo metálico.",
+    "Nota: muy oscura."
+   ],
+   "imagenes": [
+    "img/magnetita_1.jpg",
+    "img/magnetita_2.jpg",
+    "img/magnetita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "pirolusita",
+   "comun": "Pirolusita",
+   "alternativos": [],
+   "formula": "MnO₂",
+   "preguntar_formula": true,
+   "nombre_en": "Pyrolusite",
+   "rasgos": [
+    "Sistema tetragonal.",
+    "Fibroso, dendrítico, concrecionado, columnar, botroidal.",
+    "Negro, gris oscuro.",
+    "Mate o brillo metálico.",
+    "Nota: el hábito dendrítico es exclusivo; más parda y de brillo menos metálico que los anteriores."
+   ],
+   "imagenes": [
+    "img/pirolusita_1.jpg",
+    "img/pirolusita_2.jpg",
+    "img/pirolusita_3.jpg",
+    "img/pirolusita_4.jpg",
+    "img/pirolusita_5.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "rutilo",
+   "comun": "Rutilo",
+   "alternativos": [],
+   "formula": "TiO₂",
+   "preguntar_formula": true,
+   "nombre_en": "Rutile",
+   "rasgos": [
+    "Sistema tetragonal.",
+    "Cristales prismáticos alargados con terminaciones bipiramidales y estriaciones, masivo, granular.",
+    "Pardo, rojizo, amarillento, azulado, violeta, oscuro.",
+    "Brillo adamantino.",
+    "Nota: maclas en codo características."
+   ],
+   "imagenes": [
+    "img/rutilo_1.jpg",
+    "img/rutilo_2.jpg",
+    "img/rutilo_3.jpg",
+    "img/rutilo_4.jpg"
+   ],
+   "fotos_web": []
+  }
+ ]
+}
