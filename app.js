@@ -213,6 +213,7 @@ function siguiente() {
   const visibles = camposVisibles(t);
   for (const id of CAMPOS) $("lbl-" + id.slice(2)).hidden = !visibles.includes(id);
   $("txt-comun").textContent = t.tipo === "mineral" ? "Nombre del mineral" : "Nombre común";
+  $("txt-clase").textContent = t.tipo === "mineral" ? "Grupo" : "Clase";
   $("r-clase").enterKeyHint = "done";
   visibles.forEach((id, i) => { $(id).enterKeyHint = i === visibles.length - 1 ? "done" : "next"; });
   $("form-respuesta").querySelector(".acciones").hidden = false;
@@ -282,7 +283,8 @@ function aceptadosComun(t) {
 const CAMPOS = ["r-comun", "r-cientifico", "r-formula", "r-clase"];
 
 function camposVisibles(t) {
-  if (t.tipo === "mineral") return t.preguntar_formula ? ["r-comun", "r-formula"] : ["r-comun"];
+  // Minerales: nombre, fórmula (solo si es sencilla) y grupo (la clase mineral: Haluros, Sulfuros…).
+  if (t.tipo === "mineral") return t.preguntar_formula ? ["r-comun", "r-formula", "r-clase"] : ["r-comun", "r-clase"];
   return ["r-comun", "r-cientifico", "r-clase"];
 }
 
@@ -310,8 +312,8 @@ function comprobar(rendirse) {
       estado: () => comparar($("r-cientifico").value, [t.cientifico]) },
     "r-formula": { nombre: "Fórmula", correcto: t.formula,
       estado: () => compararFormula($("r-formula").value, [t.formula, ...(t.formulas_validas || [])]) },
-    "r-clase": { nombre: "Clase", correcto: t.clase,
-      estado: () => comparar($("r-clase").value.replace(/^\s*clase\s+/i, ""), [t.clase, ...t.sinonimos_clase]) },
+    "r-clase": { nombre: mineral ? "Grupo" : "Clase", correcto: t.clase,
+      estado: () => comparar($("r-clase").value.replace(/^\s*(clase|grupo)\s+/i, ""), [t.clase, ...t.sinonimos_clase]) },
   };
   const campos = camposVisibles(t).map((id) => ({ id, ...todos[id], estado: rendirse ? "ko" : todos[id].estado() }));
   const acierto = campos.every((c) => c.estado !== "ko");
@@ -344,7 +346,7 @@ function comprobar(rendirse) {
   // En minerales la línea bajo el nombre es la fórmula (sin cursiva).
   $("f-cientifico").textContent = mineral ? "Fórmula: " + (t.formula || "—") : t.cientifico;
   $("f-cientifico").classList.toggle("cursiva", !mineral);
-  $("f-clase").textContent = "Clase: " + t.clase;
+  $("f-clase").textContent = (mineral ? "Grupo: " : "Clase: ") + t.clase;
   // Algunas clases traen orden y otras subfilo: se muestra lo que haya.
   $("f-orden").textContent = t.orden ? "Orden: " + t.orden : t.subfilo ? "Subfilo: " + t.subfilo : "";
   $("f-orden").hidden = !t.orden && !t.subfilo;
