@@ -115,6 +115,13 @@
    "grupo": "Minerales",
    "orden": 7,
    "total": 2
+  },
+  {
+   "id": "min-nesosilicatos",
+   "clase": "Nesosilicatos",
+   "grupo": "Minerales",
+   "orden": 8,
+   "total": 6
   }
  ]
 }

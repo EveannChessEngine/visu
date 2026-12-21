@@ -1,0 +1,338 @@
+{
+ "id": "min-nesosilicatos",
+ "clase": "Nesosilicatos",
+ "sinonimos_clase": [
+  "Nesosilicatos",
+  "Nesosilicato",
+  "Silicatos",
+  "Ortosilicatos"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "granate",
+   "comun": "Granate",
+   "alternativos": [
+    "Granates",
+    "Almandino"
+   ],
+   "formula": "(Ca,Fe,Mg,Mn)₃(Al,Fe,Mn,Cr,Ti,V)₂(SiO₄)₃",
+   "preguntar_formula": false,
+   "nombre_en": "Garnet",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Cristales equidimensionales o redondeados, dodecaedrales.",
+    "Todos los colores salvo el azul.",
+    "Brillo vítreo a resinoso.",
+    "Nota: el almandino es el más común."
+   ],
+   "imagenes": [
+    "img/granate_1.jpg",
+    "img/granate_2.jpg",
+    "img/granate_3.jpg",
+    "img/granate_4.jpg",
+    "img/granate_5.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/granate_1.jpg",
+     "autor": "The Portable Antiquities Scheme, Jackie Keily, 2004-08-16 15:48:54",
+     "licencia": "CC BY-SA 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:102_garnets_from_foreshore_at_bankside_(FindID_72588).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/granate_2.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Almandine_garnet_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/granate_4.jpg",
+     "autor": "user:Lamiot",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:ClinochloreEtGrenatItaliePreovenanceAlaRefMGL35323_Mus%C3%A9umHistoireNaturelleLille_GLAM2016_PhotoLamiot_08.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/granate_5.jpg",
+     "autor": "user:Lamiot",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:ClinochloreEtGrenatItaliePreovenanceAlaRefMGL35323_Mus%C3%A9umHistoireNaturelleLille_GLAM2016_PhotoLamiot_12.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/granate_6.jpg",
+     "autor": "user:Lamiot",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:ClinochloreEtGrenatItaliePreovenanceAlaRefMGL35323_Mus%C3%A9umHistoireNaturelleLille_GLAM2016_PhotoLamiot_4.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "olivino",
+   "comun": "Olivino",
+   "alternativos": [
+    "Olivinos",
+    "Peridoto"
+   ],
+   "formula": "(Mg,Fe)₂SiO₄",
+   "formulas_validas": [
+    "SiO₄(Mg,Fe)₂"
+   ],
+   "preguntar_formula": false,
+   "nombre_en": "Olivine",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito granular, prismático.",
+    "Verde oliva.",
+    "Brillo vítreo.",
+    "Serie entre la fayalita (Fe₂SiO₄; amarillo verdoso, marrón) y la forsterita (Mg₂SiO₄; verde, amarillo pálido)."
+   ],
+   "imagenes": [
+    "img/olivino_1.jpg",
+    "img/olivino_2.jpg",
+    "img/olivino_3.jpg",
+    "img/olivino_4.jpg",
+    "img/olivino_5.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/olivino_3.jpg",
+     "autor": "Steve Jurvetson from Los Altos, USA",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Ever_wonder_what_the_Earth%E2%80%99s_mantle_looks_like%3F_(51150649117).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/olivino_4.jpg",
+     "autor": "Geolina163",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Kapfenstein_Weingut_Winkler_Hermaden_Olivinbomben_in_der_Fassade_1.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "andalucita",
+   "comun": "Andalucita",
+   "alternativos": [],
+   "formula": "Al₂SiO₅",
+   "formulas_validas": [
+    "SiO₅Al₂"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Andalusite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Cristales prismáticos cuadrangulares; hábito prismático.",
+    "Castaño, rojo, rosado, verde, violeta.",
+    "Brillo vítreo, subvítreo, graso.",
+    "Nota: la quiastolita (con una cruz oscura en la sección) es una variedad muy típica."
+   ],
+   "imagenes": [
+    "img/andalucita_1.jpg",
+    "img/andalucita_2.jpg",
+    "img/andalucita_3.jpg",
+    "img/andalucita_4.jpg",
+    "img/andalucita_5.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/andalucita_1.jpg",
+     "autor": "Parent Géry",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Andalousite_2.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/andalucita_2.jpg",
+     "autor": "Ivar Leidus",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Andalusite_-_Malacheta,_Minas_Gerais,_Brazil.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/andalucita_3.jpg",
+     "autor": "Moha112100",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Andalusite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/andalucita_4.jpg",
+     "autor": "Moha112100",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Andalusite16.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/andalucita_5.jpg",
+     "autor": "Moha112100",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Andalusite24.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/andalucita_6.jpg",
+     "autor": "Moha112100",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Andalusite37.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "distena",
+   "comun": "Distena",
+   "alternativos": [
+    "Cianita"
+   ],
+   "formula": "Al₂SiO₅",
+   "formulas_validas": [
+    "SiO₅Al₂"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Kyanite",
+   "rasgos": [
+    "Sistema triclínico.",
+    "Cristales tabulares alargados, hojosa; hábito prismático.",
+    "Azulado.",
+    "Brillo vítreo.",
+    "También llamada cianita."
+   ],
+   "imagenes": [
+    "img/distena_1.jpg",
+    "img/distena_2.jpg",
+    "img/distena_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/distena_1.jpg",
+     "autor": "Moreau.henri",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:069_Disth%C3%A8ne_Baud.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/distena_6.jpg",
+     "autor": "Elvezio",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Distene.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "sillimanita",
+   "comun": "Sillimanita",
+   "alternativos": [
+    "Silimanita"
+   ],
+   "formula": "Al₂SiO₅",
+   "formulas_validas": [
+    "SiO₅Al₂"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Sillimanite",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito prismático, fibroso (el fibroso es el más común).",
+    "Brillo céreo o sedoso."
+   ],
+   "imagenes": [
+    "img/sillimanita_1.jpg",
+    "img/sillimanita_2.jpg",
+    "img/sillimanita_3.jpg",
+    "img/sillimanita_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/sillimanita_3.jpg",
+     "autor": "Didier Descouens",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Hache_Manzat_Global_fond.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/sillimanita_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Monazite-(Ce)-Sillimanite-199870.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/sillimanita_5.jpg",
+     "autor": "Zbynek Burival",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Sillimanit-cervena-recice-hires.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/sillimanita_6.jpg",
+     "autor": "Jan Helebrant",
+     "licencia": "CC BY-SA 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Sillimanite_Al2SiO5,_chrysoberyl_BeAl2O4,_garnet_(30231393205).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "zircon",
+   "comun": "Zircón",
+   "alternativos": [
+    "Circón"
+   ],
+   "formula": "ZrSiO₄",
+   "formulas_validas": [
+    "SiO₄Zr"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Zircon",
+   "rasgos": [
+    "Sistema tetragonal.",
+    "Hábito prismático, tabular, granular, masivo.",
+    "Color rojo, verde, azul, violeta, amarillo, negro.",
+    "Brillo vítreo, adamantino."
+   ],
+   "imagenes": [
+    "img/zircon_1.jpg",
+    "img/zircon_2.jpg",
+    "img/zircon_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/zircon_1.jpg",
+     "autor": "GuyAntimoine25",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:-_Silicate_N%C2%B0_2141_ZIRCON_ch_10_mm_(La_Denise)_Le_Puy_en_Velay_(43)_Sect_17_A_inventaire_et_photo_Guy_PEGERE.jpg_r.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/zircon_2.jpg",
+     "autor": "Lech Darski",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cyrkon_-_P%C3%B3%C5%82wysep_Kola._Rosja.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/zircon_3.jpg",
+     "autor": "Nkansah Rexford",
+     "licencia": "CC BY 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Iziko_Mineral_Zircon_(cropped).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/zircon_4.jpg",
+     "autor": "Géry PARENT",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Pezzottaite,_amazonite,_zircon_7100.FS2015.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}
