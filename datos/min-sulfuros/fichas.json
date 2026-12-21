@@ -28,7 +28,22 @@
     "img/argentita_1.jpg",
     "img/argentita_2.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/argentita_2.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Acanthite-113670.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/argentita_6.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Acanthite-44115.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "bornita",
@@ -49,7 +64,22 @@
     "img/bornita_2.jpg",
     "img/bornita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/bornita_3.jpg",
+     "autor": "Zopilote0",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Bornita_y_Calcopirita_(2863023044).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/bornita_5.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Bornite-197777.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "calcopirita",
@@ -69,7 +99,15 @@
     "img/calcopirita_2.jpg",
     "img/calcopirita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/calcopirita_4.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1212_Chalkopyrit_-_Bansk%C3%A9_%C5%A0tiavnica.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "cinabrio",
@@ -90,7 +128,43 @@
     "img/cinabrio_3.jpg",
     "img/cinabrio_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/cinabrio_1.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:38Zinnober_baumholder_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cinabrio_3.jpg",
+     "autor": "Vassil",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cinabre_et_alunite_180308.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cinabrio_4.jpg",
+     "autor": "Parent Géry",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cinabre,_dolomite,_quartz_3.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cinabrio_5.jpg",
+     "autor": "Parent Géry",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cinabre,_quartz_et_calcite_(China).JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cinabrio_6.jpg",
+     "autor": "Miguel Calvo",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cinabrio_Almad%C3%A9n_1.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "esfalerita",
@@ -113,7 +187,29 @@
     "img/esfalerita_3.jpg",
     "img/esfalerita_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/esfalerita_1.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1053_Sfalerit_-_Bansk%C3%A1_%C5%A0tiavnica.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/esfalerita_3.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6150_Stari_Trg_3.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/esfalerita_6.jpg",
+     "autor": "Didier Descouens",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Blende_MHNT.MIN.1998.81.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "galena",
@@ -133,7 +229,43 @@
     "img/galena_2.jpg",
     "img/galena_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/galena_2.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6150_Stari_Trg_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/galena_3.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6289_Trep%C4%8Da_1.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/galena_4.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6289_Trep%C4%8Da_6.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/galena_5.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Anglesite-Galena-249200.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/galena_6.jpg",
+     "autor": "Parent Géry",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Angl%C3%A9site,_gal%C3%A8ne,_soufre_300-4-5390.JPG",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "marcasita",
@@ -153,7 +285,15 @@
     "img/marcasita_2.jpg",
     "img/marcasita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/marcasita_4.jpg",
+     "autor": "Darla Sondrol",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chalcopyrite_with_marcasite_(GeoDIL_number_-_1052).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "pirita",
@@ -173,7 +313,29 @@
     "img/pirita_2.jpg",
     "img/pirita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/pirita_2.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1049_Pyrit_-_Bansk%C3%A1_%C5%A0tiavnica.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/pirita_3.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1135_Pyrit_-_Hn%C3%BA%C5%A1%C5%A5a.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/pirita_6.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6150_Stari_Trg_2.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   }
  ]
 }

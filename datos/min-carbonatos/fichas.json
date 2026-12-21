@@ -33,7 +33,36 @@
     "img/aragonito_4.jpg",
     "img/aragonito_5.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/aragonito_1.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1006_Aragonit_-_Poniky.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/aragonito_2.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:17_Aragonit,_Prissian,_Tisens,_S%C3%BCdtirol,_Italien_1.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/aragonito_4.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:22_Aragonit,_Chihuahua,_Mexiko_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/aragonito_5.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:24_Eisenbl%C3%BCte_(Aragonit),_Durango,_Mexiko_5.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "azurita",
@@ -53,7 +82,36 @@
     "img/azurita_2.jpg",
     "img/azurita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/azurita_2.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:17349,Azurit_Malachit_Duftit_Quarzit,Tsumeb,S.W.Afrika,287g_(2).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/azurita_3.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:17355,Azurit,Chessy,Frankreich,1520g_(3).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/azurita_4.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:17376,Azurit,Sardinien,230g_(3).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/azurita_5.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:17386,Azurit,Burra-Burra,S.Australien,305g_(4).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "calcita",
@@ -80,7 +138,43 @@
     "img/calcita_5.jpg",
     "img/calcita_6.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/calcita_1.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:07Calcit-druse_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/calcita_2.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:09_Quarz,_Calcit,_Griewies,_Rauris,_Salzburg,_%C3%96sterreich_5.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/calcita_3.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6289_Trep%C4%8Da_3.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/calcita_4.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:998_kalcit_ru%C5%BEomberok.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/calcita_6.jpg",
+     "autor": "Kora27",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Apophyllit,_Stilbit,_Calcit._Indien..2H1A7357%D0%9E%D0%92.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "cerusita",
@@ -104,7 +198,50 @@
     "img/cerusita_2.jpg",
     "img/cerusita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/cerusita_1.jpg",
+     "autor": "JJ Harrison (jjharrison89@facebook.com)",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:%22Chrome%22_Cerussite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cerusita_2.jpg",
+     "autor": "Didier Descouens",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cerusiteardeche.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cerusita_3.jpg",
+     "autor": "Didier Descouens",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cerusiteussel2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cerusita_4.jpg",
+     "autor": "Slashme",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cerussit_2508_3.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cerusita_5.jpg",
+     "autor": "Slashme",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cerussit_31279_1.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cerusita_6.jpg",
+     "autor": "Slashme",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cerussit_31313_2.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "dolomita",
@@ -125,7 +262,50 @@
     "img/dolomita_2.jpg",
     "img/dolomita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/dolomita_1.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1083_Dolomit_-_Sidorovo.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/dolomita_2.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1194_Fe_dolomit_ankerit_-_Magurka.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/dolomita_3.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6150_Stari_Trg_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/dolomita_4.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6150_Stari_Trg_7.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/dolomita_5.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:6289_Trep%C4%8Da_6.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/dolomita_6.jpg",
+     "autor": "Michael C. Rygel",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:BMR_Mml_000-0_50x_a_ppl.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "malaquita",
@@ -145,7 +325,43 @@
     "img/malaquita_2.jpg",
     "img/malaquita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/malaquita_1.jpg",
+     "autor": "User:Metodicar\nDerivative work MagentaGreen",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:10_malahit_sa_Urala_(r%D0%B5t%D0%BEuch%D0%B5d).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/malaquita_3.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1142_Malachit_kreme%C5%88_-_Podlipa.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/malaquita_4.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:17349,Azurit_Malachit_Duftit_Quarzit,Tsumeb,S.W.Afrika,287g_(4).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/malaquita_5.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:21Malachit_schulenburg_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/malaquita_6.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:2553,Azurit_Malachit,S.W.Afrika,312g_(3).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   }
  ]
 }

@@ -30,7 +30,29 @@
     "img/goethita_4.jpg",
     "img/goethita_5.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/goethita_2.jpg",
+     "autor": "Géry PARENT",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Adamite,_goethite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/goethita_3.jpg",
+     "autor": "Darla Sondrol",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Aurichalcite_(GeoDIL_number_-_796).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/goethita_4.jpg",
+     "autor": "Géry PARENT",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chrysocolla,_hemimorphite,_goethite.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "hematites",
@@ -56,7 +78,29 @@
     "img/hematites_4.jpg",
     "img/hematites_5.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/hematites_3.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1156_Siderit_hematit_kreme%C5%88_-_Mlynky.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/hematites_4.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1216_Hematit_-_Liptovska_Luzna.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/hematites_5.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:996_hematit_prievalec.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "magnetita",
@@ -78,7 +122,29 @@
     "img/magnetita_2.jpg",
     "img/magnetita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/magnetita_1.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1011_Magnetit_-_Vyhne.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/magnetita_2.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:20Magnetite-malmberget_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/magnetita_6.jpg",
+     "autor": "Ringwoodit",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cordierit-Magnetit-Hornfels_XPL.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "pirolusita",
@@ -101,7 +167,15 @@
     "img/pirolusita_4.jpg",
     "img/pirolusita_5.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/pirolusita_1.jpg",
+     "autor": "HolDu",
+     "licencia": "CC BY-SA 3.0 DE",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Pyrolusit_(OM1)144A.JPG",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "rutilo",
@@ -123,7 +197,22 @@
     "img/rutilo_3.jpg",
     "img/rutilo_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/rutilo_3.jpg",
+     "autor": "Masha Milshina",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Amesite_and_Rutile_02.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/rutilo_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Brookite-Quartz-Rutile-t5085a.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   }
  ]
 }

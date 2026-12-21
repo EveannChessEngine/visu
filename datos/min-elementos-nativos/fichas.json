@@ -27,7 +27,15 @@
     "img/azufre_3.jpg",
     "img/azufre_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/azufre_2.jpg",
+     "autor": "Silar",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:02024_1498_Iron_slag.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "cobre",
@@ -49,7 +57,15 @@
     "img/cobre_2.jpg",
     "img/cobre_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/cobre_1.jpg",
+     "autor": "CarlesMillan",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1115M-copper1.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "diamante",
@@ -69,7 +85,22 @@
     "img/diamante_2.jpg",
     "img/diamante_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/diamante_1.jpg",
+     "autor": "Pavel.Somov",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Diamond_(side_view).png",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/diamante_3.jpg",
+     "autor": "Nessa Eull",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Corundum_(GeoDIL_number_-_1427).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "grafito",
@@ -89,7 +120,15 @@
     "img/grafito_2.jpg",
     "img/grafito_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/grafito_4.jpg",
+     "autor": "Kasatkin, Anatoly V. and Cámara, Fernando and Chukanov, Nikita V. and Škoda, Rad",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Patynite,_a_New_Mineral_from_the_Patynskiy_Massif_(fig._4).png",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "oro",
@@ -110,7 +149,36 @@
     "img/oro_2.jpg",
     "img/oro_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/oro_2.jpg",
+     "autor": "Rock Currier",
+     "licencia": "CC BY 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Altaite_and_Gold_-_Browns_Flat,_Bald_Mountains,_Calaveras_County,_California,_USA.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/oro_3.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Auriferous_brecciated_quartz-adularia_rhyolite_(Sleeper_Rhyolite_Gold_Ore,_Nevada)_2_(14739423003).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/oro_5.jpg",
+     "autor": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gold_(48723750403).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/oro_6.jpg",
+     "autor": "Auckland Museum  Collections from Auckland, Aotearoa New Zealand",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gold_(48723788778).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "plata",
@@ -133,7 +201,43 @@
     "img/plata_3.jpg",
     "img/plata_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/plata_1.jpg",
+     "autor": "Dave Dyet http://www.dyet.com",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:03414_silver_Cobalt-Ontario.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/plata_2.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Acanthite-Silver-imiter1.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/plata_3.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Acanthite-Silver-pr04b.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/plata_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Acanthite-Silver-rom24d.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/plata_6.jpg",
+     "autor": "Parent Géry",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Argent_natif_2(Norv%C3%A8ge).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   }
  ]
 }

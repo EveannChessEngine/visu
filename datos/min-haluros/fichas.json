@@ -29,7 +29,36 @@
     "img/carnalita_3.jpg",
     "img/carnalita_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/carnalita_3.jpg",
+     "autor": "Miguelsierra",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Carnalita.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/carnalita_4.jpg",
+     "autor": "Sopivnik I.",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Carnallit_cristalls.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/carnalita_5.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Carnallite_(GeoDIL_number_-_208).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/carnalita_6.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Carnallite_(GeoDIL_number_-_213).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "fluorita",
@@ -55,7 +84,29 @@
     "img/fluorita_6.jpg",
     "img/fluorita_7.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/fluorita_1.jpg",
+     "autor": "Roy Zuo",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:(20260504)_Leipzig_University_exhibit_07.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/fluorita_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Beryl-Fluorite-k-167a.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/fluorita_5.jpg",
+     "autor": "Parent Géry",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Calcite,_quartz_300-4-1339.JPG",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "halita",
@@ -78,7 +129,22 @@
     "img/halita_3.jpg",
     "img/halita_4.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/halita_3.jpg",
+     "autor": "Joan Rosell, from rosellminerals.com",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Canutite-Magnesiokoritnigite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/halita_5.jpg",
+     "autor": "C26.AI",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Dead_Sea_Halite_Terraces_and_Salt_Crust_Formations_01.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "silvina",
@@ -101,7 +167,43 @@
     "img/silvina_2.jpg",
     "img/silvina_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/silvina_1.jpg",
+     "autor": "Darla Sondrol",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Halite_and_sylvite_(GeoDIL_number_-_177).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/silvina_2.jpg",
+     "autor": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)\n\nPublicada por/Pu",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Mineral_Silvina_GDFL105.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/silvina_3.jpg",
+     "autor": "Beatrice Murch from Buenos  Aires, Argentina",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Museo_de_La_Plata_-_Silvita.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/silvina_5.jpg",
+     "autor": "Aibdescalzo",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Silvita_Museo_de_la_Plata.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/silvina_6.jpg",
+     "autor": "Toma1974",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Sylvine1.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   }
  ]
 }

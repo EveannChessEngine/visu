@@ -101,6 +101,20 @@
    "grupo": "Minerales",
    "orden": 5,
    "total": 6
+  },
+  {
+   "id": "min-sulfatos",
+   "clase": "Sulfatos, cromatos, molibdatos y wolframatos",
+   "grupo": "Minerales",
+   "orden": 6,
+   "total": 4
+  },
+  {
+   "id": "min-fosfatos",
+   "clase": "Fosfatos, arseniatos y vanadatos",
+   "grupo": "Minerales",
+   "orden": 7,
+   "total": 2
   }
  ]
 }

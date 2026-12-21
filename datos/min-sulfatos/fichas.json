@@ -1,0 +1,250 @@
+{
+ "id": "min-sulfatos",
+ "clase": "Sulfatos, cromatos, molibdatos y wolframatos",
+ "sinonimos_clase": [
+  "Sulfatos, cromatos, molibdatos y wolframatos",
+  "Sulfatos y cromatos",
+  "Sulfatos",
+  "Cromatos",
+  "Sulfatos cromatos"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "baritina",
+   "comun": "Baritina",
+   "alternativos": [
+    "Barita",
+    "Baritita"
+   ],
+   "formula": "BaSO₄",
+   "formulas_validas": [
+    "SO₄Ba"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Baryte",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito tabular.",
+    "Incoloro, blanco, anaranjado, azulado, marrón.",
+    "Brillo vítreo, perlado.",
+    "Nota: cristales tabulares muy característicos; colores claros."
+   ],
+   "imagenes": [
+    "img/baritina_1.jpg",
+    "img/baritina_2.jpg",
+    "img/baritina_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/baritina_1.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:03Baryt-pyrit_dreislar_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/baritina_2.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1196_Barit_dolomit_-_Bansk%C3%A1_%C5%A0tiavnica.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/baritina_3.jpg",
+     "autor": "Simeon87",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:2012_Tucson_Gem_%26_Mineral_Show_1117.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/baritina_5.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Alstonite-Baryte-216042.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "cromita",
+   "comun": "Cromita",
+   "alternativos": [],
+   "formula": "FeCr₂O₄",
+   "formulas_validas": [
+    "Cr₂O₄Fe"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Chromite",
+   "rasgos": [
+    "Sistema cúbico.",
+    "Hábito masivo, granular, cristales octaédricos.",
+    "Negro.",
+    "Brillo metálico, submetálico.",
+    "Nota: no confundir con la magnetita, que es más metálica."
+   ],
+   "imagenes": [
+    "img/cromita_1.jpg",
+    "img/cromita_2.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/cromita_2.jpg",
+     "autor": "Darla Sondrol",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chromite_(GeoDIL_number_-_1404).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cromita_3.jpg",
+     "autor": "Andrew Silver",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chromite_-_USGS_Mineral_Specimens_292.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cromita_4.jpg",
+     "autor": "Andrew Silver",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chromite_-_USGS_Mineral_Specimens_297.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cromita_5.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chromite_band_in_serpentinite_(Neoarchean;_Red_Lodge_Chromite_District,_Beartooth_Mountains,_Montana,_USA)_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cromita_6.jpg",
+     "autor": "Leon Hupperichs",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chromite-108706.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "yeso",
+   "comun": "Yeso",
+   "alternativos": [],
+   "formula": "CaSO₄·2H₂O",
+   "formulas_validas": [
+    "SO₄Ca·2H₂O",
+    "CaSO₄2H₂O",
+    "SO₄Ca2H₂O"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Gypsum",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Cristales tabulares, alargados, fibroso o granular.",
+    "Incoloro, blanco, gris, rojo, amarillento, castaño.",
+    "Brillo vítreo a sedoso en los cristales, nacarado en las superficies de exfoliación.",
+    "Nota: el hábito fibroso es el más común; la \"rosa del desierto\" es yeso."
+   ],
+   "imagenes": [
+    "img/yeso_1.jpg",
+    "img/yeso_2.jpg",
+    "img/yeso_3.jpg",
+    "img/yeso_4.jpg",
+    "img/yeso_5.jpg",
+    "img/yeso_6.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/yeso_1.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1064_Sadrovec_-_Bansk%C3%A1_%C5%A0tiavnica.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/yeso_4.jpg",
+     "autor": "Rygel, M.C.",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chickenwire_Gypsum_anhydrite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/yeso_6.jpg",
+     "autor": "Pacific Museum of Earth from Canada",
+     "licencia": "CC BY-SA 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gypsum_(49025470497).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "celestina",
+   "comun": "Celestina",
+   "alternativos": [
+    "Celestita"
+   ],
+   "formula": "SrSO₄",
+   "formulas_validas": [
+    "SO₄Sr"
+   ],
+   "preguntar_formula": true,
+   "nombre_en": "Celestine",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Hábito tabular, fibroso, granular, acicular.",
+    "Incoloro, gris, azulado, verde, naranja.",
+    "Brillo vítreo o perlado."
+   ],
+   "imagenes": [
+    "img/celestina_1.jpg",
+    "img/celestina_2.jpg",
+    "img/celestina_3.jpg",
+    "img/celestina_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/celestina_1.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1166_Celest%C3%ADn_sadrovec_-_%C5%A0pania_Dolina.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/celestina_2.jpg",
+     "autor": "Bergminerale[1]",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Blau_Baryt_8053.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/celestina_3.jpg",
+     "autor": "Pablo Alberto Salguero Quiles",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Celestina_mineral.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/celestina_4.jpg",
+     "autor": "Animalculum",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Celestine,_Musee_de_Mineralogie,_Paris,_2025,_3.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/celestina_5.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Celestine-121053.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/celestina_6.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Celestine-122853.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}

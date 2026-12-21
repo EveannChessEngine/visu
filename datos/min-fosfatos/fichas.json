@@ -1,0 +1,124 @@
+{
+ "id": "min-fosfatos",
+ "clase": "Fosfatos, arseniatos y vanadatos",
+ "sinonimos_clase": [
+  "Fosfatos, arseniatos y vanadatos",
+  "Fosfatos",
+  "Fosfatos arseniatos vanadatos",
+  "Arseniatos",
+  "Vanadatos"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "apatito",
+   "comun": "Apatito",
+   "alternativos": [],
+   "formula": "Ca₅(PO₄)₃(F,Cl,OH)",
+   "preguntar_formula": false,
+   "nombre_en": "Apatite",
+   "rasgos": [
+    "Sistema hexagonal.",
+    "Hábito columnar corto, tabular, masivo (a veces acabado en punta).",
+    "Parduzco, verdoso, azulado, rosado, amarillento.",
+    "Brillo vítreo.",
+    "Nota: los colores más típicos son verdoso, azulado y amarillento."
+   ],
+   "imagenes": [
+    "img/apatito_1.jpg",
+    "img/apatito_2.jpg",
+    "img/apatito_3.jpg",
+    "img/apatito_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/apatito_1.jpg",
+     "autor": "Adam Ognisty",
+     "licencia": "CC BY 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1_apatyt.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/apatito_2.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:53981_Apatit_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/apatito_3.jpg",
+     "autor": "Francesco Bini",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Alta,_musei,_campioni_di_roccia,_apatite-albite,_dal_seiland.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/apatito_5.jpg",
+     "autor": "Raimond Spekking",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Apatit-1604.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/apatito_6.jpg",
+     "autor": "Pacific Museum of Earth from Canada",
+     "licencia": "CC BY-SA 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Apatite_(48293949357).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "piromorfita",
+   "comun": "Piromorfita",
+   "alternativos": [],
+   "formula": "Pb₅(PO₄)₃Cl",
+   "preguntar_formula": false,
+   "nombre_en": "Pyromorphite",
+   "rasgos": [
+    "Sistema hexagonal.",
+    "Hábito prismático corto, hexagonal, fibroso, granular, botroidal.",
+    "Pardo, verde, azulado, rojo, amarillo, grisáceo.",
+    "Brillo adamantino.",
+    "Nota: cristales hexagonales muy cortitos, normalmente verdes."
+   ],
+   "imagenes": [
+    "img/piromorfita_1.jpg",
+    "img/piromorfita_2.jpg",
+    "img/piromorfita_3.jpg",
+    "img/piromorfita_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/piromorfita_1.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:26Pyromorphite_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/piromorfita_2.jpg",
+     "autor": "Vassia Atanassova - Spiritia",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Earth-and-Man--Pyromorphite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/piromorfita_3.jpg",
+     "autor": "Dguendel",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Freiberg,_Terra_mineralia,_Malachit,_Pyromorphit.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/piromorfita_4.jpg",
+     "autor": "Yinan Chen",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gfp-pyromorphite.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}
