@@ -1,0 +1,121 @@
+{
+ "id": "min-inosilicatos",
+ "clase": "Inosilicatos",
+ "sinonimos_clase": [
+  "Inosilicatos",
+  "Inosilicato"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "augita",
+   "comun": "Augita",
+   "alternativos": [],
+   "formula": "(Ca,Mg,Fe)₂(Si,Al)₂O₆",
+   "preguntar_formula": false,
+   "nombre_en": "Augite",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Cristales casi cuadrangulares.",
+    "Marrón, negro, verdoso.",
+    "Brillo vítreo o céreo.",
+    "Piroxeno: cadena sencilla; prismas gruesos y cortos; mayor densidad.",
+    "Nota: cristales más recortados (cortos) que la hornblenda."
+   ],
+   "imagenes": [
+    "img/augita_1.jpg",
+    "img/augita_2.jpg",
+    "img/augita_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/augita_1.jpg",
+     "autor": "Siim Sepp (Sandatlas)",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:00031_6_cm_grossular_calcite_augite_skarn.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/augita_3.jpg",
+     "autor": "Manfred Mader",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Augit_Grube_Clara,Oberwolfach,Schwarzwald,Deutschland.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/augita_4.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Augite_(GeoDIL_number_-_1604).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/augita_5.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Augite_(GeoDIL_number_-_403).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/augita_6.jpg",
+     "autor": "Rock Currier",
+     "licencia": "CC BY 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Augite_-_Ross_Island,_Victoria_Land,_Eastern_Antarctica.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "hornblenda",
+   "comun": "Hornblenda",
+   "alternativos": [],
+   "formula": "Ca₂(Mg,Fe,Al)₅(Al,Si)₈O₂₂(OH)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Hornblende",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Cristales prismáticos alargados, también aciculares o fibrosos.",
+    "Marrón, verdoso.",
+    "Mate, brillo submetálico, vítreo.",
+    "Anfíbol: cadena doble; prismas alargados; exfoliación mejor definida.",
+    "Nota: cristales más largos que anchos."
+   ],
+   "imagenes": [
+    "img/hornblenda_1.jpg",
+    "img/hornblenda_2.jpg",
+    "img/hornblenda_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/hornblenda_1.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:18Hornblende_schweden_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/hornblenda_3.jpg",
+     "autor": "Dave Dyet http://www.shutterstone.com  http://www.dyet.com",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Amphibole_2-_Hornblende_in_rock_Iron_aluminum_silicate_Lucas_County_Iowa_2074.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/hornblenda_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Apatite-(CaOH)-Hornblende-38354.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/hornblenda_5.jpg",
+     "autor": "Rudolf Pohl",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:GranoInkl.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}

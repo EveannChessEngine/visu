@@ -1,0 +1,292 @@
+{
+ "id": "min-filosilicatos",
+ "clase": "Filosilicatos",
+ "sinonimos_clase": [
+  "Filosilicatos",
+  "Filosilicato"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "biotita",
+   "comun": "Biotita",
+   "alternativos": [],
+   "formula": "K(Mg,Fe)₃AlSi₃O₁₀(OH,F)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Biotite",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Comúnmente laminillas diseminadas o agregadas.",
+    "Marrón oscura, verde, marrón rojizo.",
+    "Brillo vítreo, perlado."
+   ],
+   "imagenes": [
+    "img/biotita_1.jpg",
+    "img/biotita_2.jpg",
+    "img/biotita_3.jpg",
+    "img/biotita_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/biotita_2.jpg",
+     "autor": "Amada44",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Actinolite_and_biotite_in_the_Museo_Cantonale_di_storia_naturale_di_Lugano.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/biotita_3.jpg",
+     "autor": "Kritzolina",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Almandine_on_biotite_shale.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "caolinita",
+   "comun": "Caolinita",
+   "alternativos": [
+    "Caolín"
+   ],
+   "formula": "Al₂Si₂O₅(OH)₄",
+   "preguntar_formula": false,
+   "nombre_en": "Kaolinite",
+   "rasgos": [
+    "Sistema triclínico.",
+    "Masa compacta.",
+    "Blanco.",
+    "Mate, nacarado.",
+    "Nota: mineral con el que se hace la tiza."
+   ],
+   "imagenes": [
+    "img/caolinita_1.jpg",
+    "img/caolinita_2.jpg",
+    "img/caolinita_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/caolinita_5.jpg",
+     "autor": "Siim Sepp",
+     "licencia": "CC BY-SA 2.5",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Kaoliniit.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/caolinita_6.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Kaolinite_(GeoDIL_number_-_2356).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "clorita",
+   "comun": "Clorita",
+   "alternativos": [],
+   "formula": "(Mg,Fe)₃(Si,Al)₄O₁₀(OH)₂·(Mg,Fe)₃(OH)₆",
+   "preguntar_formula": false,
+   "nombre_en": "Chlorite group",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Escamoso, masivo.",
+    "Verdoso, gris claro.",
+    "Brillo vítreo, perlado, mate."
+   ],
+   "imagenes": [
+    "img/clorita_1.jpg",
+    "img/clorita_2.jpg",
+    "img/clorita_3.jpg",
+    "img/clorita_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/clorita_1.jpg",
+     "autor": "Didier Descouens",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chamosite-Klementite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/clorita_4.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:08Chlorit-albit_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/clorita_5.jpg",
+     "autor": "Didier Descouens",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cookeite.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/clorita_6.jpg",
+     "autor": "Fennefoss geomuseum",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:LANDSVERK-1_kwarts-chloriet-microklien_blue-BG_compr.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "flogopita",
+   "comun": "Flogopita",
+   "alternativos": [],
+   "formula": "K(Mg,Fe,Mn)₃AlSi₃O₁₀(OH,F)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Phlogopite",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Hábito laminar, prismático hexagonal.",
+    "Pardo amarillento, verdoso, rojo, gris, blanco.",
+    "Brillo vítreo, perlado.",
+    "Nota: color marrón dorado."
+   ],
+   "imagenes": [
+    "img/flogopita_1.jpg",
+    "img/flogopita_2.jpg",
+    "img/flogopita_3.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "moscovita",
+   "comun": "Moscovita",
+   "alternativos": [],
+   "formula": "KAl₂(AlSi₃O₁₀)(OH)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Muscovite",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Laminar, cristales tabulares de contorno hexagonal.",
+    "Incoloro, blanco plateado.",
+    "Brillo vítreo a perlado."
+   ],
+   "imagenes": [
+    "img/moscovita_1.jpg",
+    "img/moscovita_2.jpg",
+    "img/moscovita_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/moscovita_2.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:15_Muskovit,_Lappland,_Norwegen_4.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/moscovita_3.jpg",
+     "autor": "Francesco Bini",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Alta,_musei,_campioni_di_roccia,_muscovite-granato_e_tormalina,_da_langfjord.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/moscovita_4.jpg",
+     "autor": "Strubbl",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cafarsit_Albit_Biotit_Muskovit_21489_2.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "serpentina",
+   "comun": "Serpentina",
+   "alternativos": [],
+   "formula": "Mg₆Si₄O₁₀(OH)₈",
+   "preguntar_formula": false,
+   "nombre_en": "Serpentine subgroup",
+   "rasgos": [
+    "Sistema rómbico.",
+    "Laminar, en escamas, fibrosa o compacta.",
+    "Verde pálido a negro.",
+    "Brillo graso, céreo, sedoso."
+   ],
+   "imagenes": [
+    "img/serpentina_1.jpg",
+    "img/serpentina_2.jpg",
+    "img/serpentina_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/serpentina_2.jpg",
+     "autor": "Hannes Grobe",
+     "licencia": "CC BY-SA 2.5",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Verdit_hg.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/serpentina_3.jpg",
+     "autor": "Kritzolina",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:L%C3%B6llingite_and_Serpentine_02.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/serpentina_4.jpg",
+     "autor": "Kritzolina",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:L%C3%B6llingite_and_Serpentine_01.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/serpentina_5.jpg",
+     "autor": "John Krygier",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Lizardite-362595.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/serpentina_6.jpg",
+     "autor": "Astynax",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Chatoyant_serpentine_01.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "talco",
+   "comun": "Talco",
+   "alternativos": [],
+   "formula": "Mg₃Si₄O₁₀(OH)₂",
+   "preguntar_formula": false,
+   "nombre_en": "Talc",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Agregados escamosos, fibrosos y masas compactas.",
+    "Gris, blanco verdoso, plateado.",
+    "Brillo perlado en escamas y céreo en masa."
+   ],
+   "imagenes": [
+    "img/talco_1.jpg",
+    "img/talco_2.jpg",
+    "img/talco_3.jpg",
+    "img/talco_4.jpg",
+    "img/talco_5.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/talco_3.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Quartz-Talc-tmix07-127a.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/talco_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Talc-121775.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}

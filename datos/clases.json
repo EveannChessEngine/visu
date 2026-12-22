@@ -122,6 +122,34 @@
    "grupo": "Minerales",
    "orden": 8,
    "total": 6
+  },
+  {
+   "id": "min-sorosilicatos",
+   "clase": "Sorosilicatos",
+   "grupo": "Minerales",
+   "orden": 9,
+   "total": 1
+  },
+  {
+   "id": "min-ciclosilicatos",
+   "clase": "Ciclosilicatos",
+   "grupo": "Minerales",
+   "orden": 10,
+   "total": 3
+  },
+  {
+   "id": "min-inosilicatos",
+   "clase": "Inosilicatos",
+   "grupo": "Minerales",
+   "orden": 11,
+   "total": 2
+  },
+  {
+   "id": "min-filosilicatos",
+   "clase": "Filosilicatos",
+   "grupo": "Minerales",
+   "orden": 12,
+   "total": 7
   }
  ]
 }

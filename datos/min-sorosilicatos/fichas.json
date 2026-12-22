@@ -1,0 +1,77 @@
+{
+ "id": "min-sorosilicatos",
+ "clase": "Sorosilicatos",
+ "sinonimos_clase": [
+  "Sorosilicatos",
+  "Sorosilicato"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "epidota",
+   "comun": "Epidota",
+   "alternativos": [],
+   "formula": "Ca₂FeAl₂(Si₂O₇)(SiO₄)O(OH)",
+   "preguntar_formula": false,
+   "nombre_en": "Epidote",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Hábito prismático.",
+    "Verde.",
+    "Brillo vítreo.",
+    "Nota: verde oscuro; cristales más largos que anchos."
+   ],
+   "imagenes": [
+    "img/epidota_1.jpg",
+    "img/epidota_2.jpg",
+    "img/epidota_3.jpg",
+    "img/epidota_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/epidota_1.jpg",
+     "autor": "Moreau.henri",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:086_Epidote_Riec-sur-Belon.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/epidota_2.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1994_Epidot_kreme%C5%88_kalcit_melaf%C3%BDr_-_Malu%C5%BEin%C3%A1_Svidovo.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/epidota_3.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:27528,Epidot,Zagros_Gebirke,Qom_Prov._Marcazi,Iran,523g_(6).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/epidota_4.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:27529,Epidot_Laumonith_Quarz,Zagros_Gebirke,Qom_Prov._Marcazi,Iran,447,7g_(4).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/epidota_5.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:33049,Epidot_Fluorit_Quarz,Westmarken,Oslo,77,3g_(1).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/epidota_6.jpg",
+     "autor": "Holger Krause",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:3315,Epidot_Calcit_Rhipidolith,Hirzbach,Fuschertal,Land_Salzburg,%C3%96sterreich,795,4g_(5).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}

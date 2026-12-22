@@ -1,0 +1,169 @@
+{
+ "id": "min-ciclosilicatos",
+ "clase": "Ciclosilicatos",
+ "sinonimos_clase": [
+  "Ciclosilicatos",
+  "Ciclosilicato"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "berilo",
+   "comun": "Berilo",
+   "alternativos": [],
+   "formula": "Be₃Al₂(SiO₃)₆",
+   "preguntar_formula": false,
+   "nombre_en": "Beryl",
+   "rasgos": [
+    "Sistema hexagonal.",
+    "Cristales hexagonales prismáticos.",
+    "Aguamarina, blanquecino, grisáceo, amarillento, rosáceo, verdoso.",
+    "Brillo vítreo, céreo, graso.",
+    "Nota: caras muy definidas, muy transparente."
+   ],
+   "imagenes": [
+    "img/berilo_1.jpg",
+    "img/berilo_2.jpg",
+    "img/berilo_3.jpg",
+    "img/berilo_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/berilo_2.jpg",
+     "autor": "Géry PARENT",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Alkali-beryl,_quartz.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/berilo_3.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Beryl_(GeoDIL_number_-_1865).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/berilo_4.jpg",
+     "autor": "Stephanie Clifford from Arlington, VA, USA",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Beryl_-_NH_(2933073146).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/berilo_5.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Beryl-0128-01a.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/berilo_6.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Beryl-166737.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "cordierita",
+   "comun": "Cordierita",
+   "alternativos": [],
+   "formula": "(Mg,Fe)₂Al₄Si₅O₁₈",
+   "preguntar_formula": false,
+   "nombre_en": "Cordierite",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Pseudohexagonal prismático, masivo.",
+    "Azul, verdoso, amarillento, incoloro.",
+    "Brillo vítreo o graso."
+   ],
+   "imagenes": [
+    "img/cordierita_1.jpg",
+    "img/cordierita_2.jpg",
+    "img/cordierita_3.jpg",
+    "img/cordierita_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/cordierita_4.jpg",
+     "autor": "Density",
+     "licencia": "CC BY-SA 2.5",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cordierit.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cordierita_5.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cordierite_(GeoDIL_number_-_1862).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cordierita_6.jpg",
+     "autor": "Jan Helebrant",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cordierite_Mg2Al4Si5O18_(11185998225).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "turmalina",
+   "comun": "Turmalina",
+   "alternativos": [],
+   "formula": "(Na,Ca)(Al,Fe,Li)(Al,Mg,Mn)₆(BO₃)₃(Si₆O₁₈)(OH,F)₄",
+   "preguntar_formula": false,
+   "nombre_en": "Tourmaline",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Hábito prismático o columnar, estrías longitudinales.",
+    "Negro, marrón, verdoso, azul, rosa, amarillo.",
+    "Brillo vítreo.",
+    "Nota: cristales alargados."
+   ],
+   "imagenes": [
+    "img/turmalina_1.jpg",
+    "img/turmalina_2.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/turmalina_1.jpg",
+     "autor": "Battistini Riccardo",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:..Tourmaline_-_Tourmali.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/turmalina_2.jpg",
+     "autor": "Kora27",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:2H1A7275%D0%9E%D0%92.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/turmalina_3.jpg",
+     "autor": "Amada44",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Black_tourmaline_and_quartz_in_the_Museo_Cantonale_di_storia_naturale_di_Lugano.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/turmalina_4.jpg",
+     "autor": "No machine-readable author provided. Kluka assumed (based on copyright claims).",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Cookeit,_turmalin_kwarc.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/turmalina_5.jpg",
+     "autor": "Vassia Atanassova - Spiritia",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Earth-and-Man--Albite,Tourmaline,Lepidolite.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}
