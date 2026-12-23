@@ -151,7 +151,22 @@
     "img/flogopita_2.jpg",
     "img/flogopita_3.jpg"
    ],
-   "fotos_web": []
+   "fotos_web": [
+    {
+     "src": "web/flogopita_1.jpg",
+     "autor": "Shannon Heinle",
+     "licencia": "CC0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Tremolite_(GeoDIL_number_-_1707).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/flogopita_3.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Annite-202026.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
   },
   {
    "id": "moscovita",

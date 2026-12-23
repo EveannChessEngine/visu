@@ -1,0 +1,271 @@
+{
+ "id": "min-tectosilicatos",
+ "clase": "Tectosilicatos",
+ "sinonimos_clase": [
+  "Tectosilicatos",
+  "Tectosilicato"
+ ],
+ "grupo": "Minerales",
+ "tipo": "mineral",
+ "fichas": [
+  {
+   "id": "cuarzo",
+   "comun": "Cuarzo",
+   "alternativos": [],
+   "formula": "SiO₂",
+   "nombre_en": "Quartz",
+   "rasgos": [
+    "Sistema trigonal.",
+    "Hábito granular, fibroso, prismático, masivo.",
+    "Incoloro, blanco. Otros colores en sus variedades.",
+    "Brillo vítreo a graso.",
+    "Variedades: amatista, jacinto de Compostela, calcedonia, heliotropo, ágata, ónix, jaspe y aventurina.",
+    "Nota: cristalino en hábito prismático."
+   ],
+   "imagenes": [
+    "img/cuarzo_1.jpg",
+    "img/cuarzo_2.jpg",
+    "img/cuarzo_3.jpg",
+    "img/cuarzo_4.jpg",
+    "img/cuarzo_5.jpg",
+    "img/cuarzo_6.jpg",
+    "img/cuarzo_7.jpg",
+    "img/cuarzo_8.jpg",
+    "img/cuarzo_9.jpg",
+    "img/cuarzo_10.jpg",
+    "img/cuarzo_11.jpg",
+    "img/cuarzo_12.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/cuarzo_1.jpg",
+     "autor": "Katerina Brynska",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:%22Maramure%C5%9F_diamonds%22.JPG",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cuarzo_2.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1098_Kreme%C5%88_-_%C5%A0obov.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cuarzo_3.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1144_Kreme%C5%88_-_%C5%A0obov.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cuarzo_4.jpg",
+     "autor": "Mineralysk",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1180_Kreme%C5%88_ortoklas_-_Smrekovica.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cuarzo_5.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:14_Fadenquarz,_Bali_Kreta,_Griechenland_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/cuarzo_6.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:20_Quarz_H%C3%A4matit,_Strahlberg,_Rimbach,_Elsass,_Frankreich_1.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "albita",
+   "comun": "Albita",
+   "alternativos": [],
+   "formula": "NaAlSi₃O₈",
+   "nombre_en": "Albite",
+   "rasgos": [
+    "Sistema triclínico.",
+    "Hábito granular, estriado y tabular.",
+    "Color blanco, rosáceo.",
+    "Brillo vítreo.",
+    "Nota: casi siempre forma maclas. Plagioclasa sódica (Na)."
+   ],
+   "imagenes": [
+    "img/albita_1.jpg",
+    "img/albita_2.jpg",
+    "img/albita_3.jpg",
+    "img/albita_4.jpg",
+    "img/albita_5.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/albita_1.jpg",
+     "autor": "Gerd Stefanik",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Actinolite_(Byssolite),_Albite-151372.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/albita_2.jpg",
+     "autor": "Joan GarciaBadalona",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Albita,_Riudarenes.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/albita_3.jpg",
+     "autor": "Leon Hupperichs",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Albite-132871.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/albita_4.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Albite-Beryl-Lepidolite-pala29b.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/albita_5.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Albite-Beryl-Quartz-ck90b.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/albita_6.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Albite-Beryl-Schorl-pala317.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "anortita",
+   "comun": "Anortita",
+   "alternativos": [],
+   "formula": "CaAl₂Si₂O₈",
+   "nombre_en": "Anorthite",
+   "rasgos": [
+    "Sistema triclínico.",
+    "Hábito granular, estriado.",
+    "Grisáceo, blanco, gris rojizo.",
+    "Brillo vítreo.",
+    "Nota: casi siempre hábitos masivos. Plagioclasa cálcica (Ca)."
+   ],
+   "imagenes": [
+    "img/anortita_1.jpg",
+    "img/anortita_2.jpg",
+    "img/anortita_3.jpg",
+    "img/anortita_4.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/anortita_1.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:30061_Anorthit_1.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/anortita_2.jpg",
+     "autor": "J. Patrick Fischer",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:30061_Anorthit_4.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/anortita_3.jpg",
+     "autor": "Tony Hisgett from Birmingham, UK",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Anorthite_(8030258410).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/anortita_6.jpg",
+     "autor": "Robert M. Lavinsky",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Anorthite-169929.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "labradorita",
+   "comun": "Labradorita",
+   "alternativos": [],
+   "formula": "(Ca,Na)(Si,Al)₄O₈",
+   "nombre_en": "Labradorite",
+   "rasgos": [
+    "Sistema triclínico.",
+    "Hábito masivo.",
+    "Verde azulado, blanco grisáceo (con reflejos irisados).",
+    "Brillo subvítreo."
+   ],
+   "imagenes": [
+    "img/labradorita_1.jpg",
+    "img/labradorita_2.jpg",
+    "img/labradorita_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/labradorita_2.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Anorthosite_with_labradorite_(Wiborg_Batholith,_1633_Ma;_Kymi_Province,_Finland)_13.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/labradorita_3.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Anorthosite_with_labradorite_(Wiborg_Batholith,_1633_Ma;_Kymi_Province,_Finland)_6.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/labradorita_5.jpg",
+     "autor": "DanielPenfield",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:GVFKAStoneToolCraftsmanShowLabradorite.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "ortosa",
+   "comun": "Ortosa",
+   "alternativos": [
+    "Ortoclasa",
+    "Feldespato potásico"
+   ],
+   "formula": "KAlSi₃O₈",
+   "nombre_en": "Orthoclase",
+   "rasgos": [
+    "Sistema monoclínico.",
+    "Hábito tabular y alargado.",
+    "Rosado, incoloro, amarillento, verdoso.",
+    "Mate, brillo vítreo."
+   ],
+   "imagenes": [
+    "img/ortosa_1.jpg",
+    "img/ortosa_2.jpg",
+    "img/ortosa_3.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/ortosa_3.jpg",
+     "autor": "Parent Géry",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Aigue-marine,_mica,_orthose_2(Chine).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  }
+ ]
+}

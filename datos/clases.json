@@ -150,6 +150,13 @@
    "grupo": "Minerales",
    "orden": 12,
    "total": 7
+  },
+  {
+   "id": "min-tectosilicatos",
+   "clase": "Tectosilicatos",
+   "grupo": "Minerales",
+   "orden": 13,
+   "total": 5
   }
  ]
 }
