@@ -284,7 +284,8 @@ const CAMPOS = ["r-comun", "r-cientifico", "r-formula", "r-clase"];
 
 function camposVisibles(t) {
   // Minerales: nombre, fórmula (solo si es sencilla) y grupo (la clase mineral: Haluros, Sulfuros…).
-  if (t.tipo === "mineral") return t.preguntar_formula ? ["r-comun", "r-formula", "r-clase"] : ["r-comun", "r-clase"];
+  // La fórmula se pregunta siempre que la ficha la tenga, pero no puntúa (ver comprobar).
+  if (t.tipo === "mineral") return t.formula ? ["r-comun", "r-formula", "r-clase"] : ["r-comun", "r-clase"];
   return ["r-comun", "r-cientifico", "r-clase"];
 }
 
@@ -292,8 +293,8 @@ function camposVisibles(t) {
 function normalizarFormula(s) {
   return (s || "")
     .replace(/[₀-₉]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x2080 + 48))
-    .replace(/[·•∙*]/g, ".")
-    .replace(/\s+/g, "");
+    .replace(/[·•∙*.]/g, "")
+    .replace(/[\s,]+/g, "");
 }
 
 function compararFormula(respuesta, validas) {
@@ -310,13 +311,14 @@ function comprobar(rendirse) {
       estado: () => comparar($("r-comun").value, aceptadosComun(t)) },
     "r-cientifico": { nombre: "Nombre científico", correcto: t.cientifico,
       estado: () => comparar($("r-cientifico").value, [t.cientifico]) },
-    "r-formula": { nombre: "Fórmula", correcto: t.formula,
+    "r-formula": { nombre: "Fórmula (no puntúa)", correcto: t.formula, noPuntua: true,
       estado: () => compararFormula($("r-formula").value, [t.formula, ...(t.formulas_validas || [])]) },
     "r-clase": { nombre: mineral ? "Grupo" : "Clase", correcto: t.clase,
       estado: () => comparar($("r-clase").value.replace(/^\s*(clase|grupo)\s+/i, ""), [t.clase, ...t.sinonimos_clase]) },
   };
   const campos = camposVisibles(t).map((id) => ({ id, ...todos[id], estado: rendirse ? "ko" : todos[id].estado() }));
-  const acierto = campos.every((c) => c.estado !== "ko");
+  // La fórmula se corrige pero no cuenta para el acierto.
+  const acierto = campos.every((c) => c.noPuntua || c.estado !== "ko");
 
   const lista = $("comparacion");
   lista.innerHTML = "";
