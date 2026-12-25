@@ -19,22 +19,14 @@
     "Hábito granular, fibroso, prismático, masivo.",
     "Incoloro, blanco. Otros colores en sus variedades.",
     "Brillo vítreo a graso.",
-    "Variedades: amatista, jacinto de Compostela, calcedonia, heliotropo, ágata, ónix, jaspe y aventurina.",
-    "Nota: cristalino en hábito prismático."
+    "Nota: cristalino en hábito prismático.",
+    "Variedades: amatista, jacinto de Compostela, calcedonia, heliotropo, ágata, ónix, jaspe y aventurina (tienen su propia tarjeta)."
    ],
    "imagenes": [
     "img/cuarzo_1.jpg",
     "img/cuarzo_2.jpg",
     "img/cuarzo_3.jpg",
-    "img/cuarzo_4.jpg",
-    "img/cuarzo_5.jpg",
-    "img/cuarzo_6.jpg",
-    "img/cuarzo_7.jpg",
-    "img/cuarzo_8.jpg",
-    "img/cuarzo_9.jpg",
-    "img/cuarzo_10.jpg",
-    "img/cuarzo_11.jpg",
-    "img/cuarzo_12.jpg"
+    "img/cuarzo_4.jpg"
    ],
    "fotos_web": [
     {
@@ -77,6 +69,289 @@
      "autor": "J. Patrick Fischer",
      "licencia": "CC BY-SA 4.0",
      "fuente": "https://commons.wikimedia.org/wiki/File:20_Quarz_H%C3%A4matit,_Strahlberg,_Rimbach,_Elsass,_Frankreich_1.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "amatista",
+   "comun": "Amatista",
+   "alternativos": [],
+   "formula": "SiO₂",
+   "nombre_en": "Amethyst",
+   "rasgos": [
+    "Variedad de cuarzo de color violeta.",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/amatista_1.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "jacinto-de-compostela",
+   "comun": "Jacinto de Compostela",
+   "alternativos": [
+    "Jacinto compostela",
+    "Jacinto"
+   ],
+   "formula": "SiO₂",
+   "nombre_en": "Hyacinth of Compostela",
+   "rasgos": [
+    "Variedad de cuarzo rojo opaco, en cristales prismáticos bipiramidales (típica de Galicia).",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/jacinto-de-compostela_1.jpg"
+   ],
+   "fotos_web": []
+  },
+  {
+   "id": "calcedonia",
+   "comun": "Calcedonia",
+   "alternativos": [],
+   "formula": "SiO₂",
+   "nombre_en": "Chalcedony",
+   "rasgos": [
+    "Variedad microcristalina de cuarzo, azulada o grisácea, de aspecto céreo.",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/calcedonia_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/calcedonia_4.jpg",
+     "autor": "JJ Harrison (https://www.jjharrison.com.au/)",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Botryoidal_Purple_Grape_Agate_Chalcedony_from_Indonesia.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/calcedonia_5.jpg",
+     "autor": "Sarranpa",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Calcedonia.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "heliotropo",
+   "comun": "Heliotropo",
+   "alternativos": [
+    "Jaspe sanguíneo",
+    "Piedra de sangre"
+   ],
+   "formula": "SiO₂",
+   "nombre_en": "Heliotrope (mineral)",
+   "rasgos": [
+    "Calcedonia verde oscura con manchas rojas.",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/heliotropo_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/heliotropo_1.jpg",
+     "autor": "Adam Ognisty",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:1_Heliotrop_Polska.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/heliotropo_2.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Bloodstone_1_(49035782298).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/heliotropo_3.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Bloodstone_3_(49036281801).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/heliotropo_4.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Bloodstone_5.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/heliotropo_5.jpg",
+     "autor": "Adam Ognisty",
+     "licencia": "CC BY 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Heliotrop_Dolny_%C5%9Al%C4%85sk_1.png",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "agata",
+   "comun": "Ágata",
+   "alternativos": [
+    "Agata"
+   ],
+   "formula": "SiO₂",
+   "nombre_en": "Agate",
+   "rasgos": [
+    "Calcedonia con bandas concéntricas de colores.",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/agata_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/agata_1.jpg",
+     "autor": "Wildfeuer",
+     "licencia": "CC BY 2.5",
+     "fuente": "https://commons.wikimedia.org/wiki/File:2006-10-30Buchst%C3%BCtzeAchat08.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/agata_2.jpg",
+     "autor": "User:Christoph Radtke",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Achatscheibe_2.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/agata_4.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Agate_(Madagascar)_2_(31941596973).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/agata_5.jpg",
+     "autor": "Toma1974",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Agate1_(cropped).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "onix",
+   "comun": "Ónix",
+   "alternativos": [
+    "Onix"
+   ],
+   "formula": "SiO₂",
+   "nombre_en": "Onyx",
+   "rasgos": [
+    "Calcedonia negra o con bandas paralelas oscuras.",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/onix_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/onix_1.jpg",
+     "autor": "John Rusk from Berkeley, CA, United States of America",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:2014-08-16-15.21.53_ZS_PMax_Mexican_Oynx-1_(14753792058).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/onix_2.jpg",
+     "autor": "John Rusk from Berkeley, CA, United States of America",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:2014-08-16-15.30.33_ZS_PMax_Mexican_Onyx-1_(14917406766).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/onix_4.jpg",
+     "autor": "Mineralogist",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Calcite-Onyx.jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "jaspe",
+   "comun": "Jaspe",
+   "alternativos": [],
+   "formula": "SiO₂",
+   "nombre_en": "Jasper",
+   "rasgos": [
+    "Cuarzo microcristalino opaco, normalmente rojo.",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/jaspe_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/jaspe_1.jpg",
+     "autor": "James St. John",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:%22Succor_Creek_Jasper%22_(Succor_Creek_Canyon_area,_Oregon,_USA)_1.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/jaspe_2.jpg",
+     "autor": "David Hiser",
+     "licencia": "Dominio público",
+     "fuente": "https://commons.wikimedia.org/wiki/File:ARROWHEAD_CHIPS_AND_SCRAPERS_FOUND_UNDER_AN_OVERHANG_IN_WATER_CANYON_-_NARA_-_545678.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/jaspe_4.jpg",
+     "autor": "Kevin M. Gill",
+     "licencia": "CC BY 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Brecciated_Jasper_(54664055034).jpg",
+     "sitio": "Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "id": "aventurina",
+   "comun": "Aventurina",
+   "alternativos": [],
+   "formula": "SiO₂",
+   "nombre_en": "Aventurine",
+   "rasgos": [
+    "Cuarzo verde con pequeños reflejos brillantes (inclusiones de mica).",
+    "Es una variedad del cuarzo."
+   ],
+   "imagenes": [
+    "img/aventurina_1.jpg"
+   ],
+   "fotos_web": [
+    {
+     "src": "web/aventurina_1.jpg",
+     "autor": "Simon Eugster --Simon 14:33, 11 April 2006 (UTC)",
+     "licencia": "CC BY-SA 3.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:AventurinUngeschliffen.jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/aventurina_2.jpg",
+     "autor": "Stephanie Clifford from Arlington, VA, USA",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Aventurine_(2933084852).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/aventurina_3.jpg",
+     "autor": "MAURO CATEB from Brazil",
+     "licencia": "CC BY 2.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Aventurine_pebbles_(6390241853).jpg",
+     "sitio": "Wikimedia Commons"
+    },
+    {
+     "src": "web/aventurina_5.jpg",
+     "autor": "Sonatona gemstones",
+     "licencia": "CC BY-SA 4.0",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Galaxy_Aventurine_Quartz.jpg",
      "sitio": "Wikimedia Commons"
     }
    ]
